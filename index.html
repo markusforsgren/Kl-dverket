@@ -3,7 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Önsketryck — Klädtryck från 1 plagg</title>
+<title>Önsketryck – Klädtryck från 1 plagg | Dalarna</title>
+<meta name="description" content="Tryck din logga eller design på kläder – redan från 1 plagg. T-shirts, hoodies, softshell-jackor, kepsar, mössor och västar. Du får alltid en mockup innan tryck. Snabb leverans i hela Sverige.">
+<meta name="keywords" content="klädtryck, tryckt t-shirt, hoodie med tryck, profilkläder, beställ från 1 plagg, Dalarna, Falun, företagsprofilering">
+<meta property="og:title" content="Önsketryck – Klädtryck från 1 plagg">
+<meta property="og:description" content="Tryck din logga på kläder från 1 plagg. T-shirts, hoodies, kepsar och mer. Mockup ingår alltid.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://onsketryck.se">
+<link rel="canonical" href="https://onsketryck.se">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Barlow+Condensed:wght@700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -11,632 +18,610 @@
 :root{
   --bg:#F7F4EF;
   --white:#FFFFFF;
-  --surface:#FFFFFF;
-  --ink:#1A1714;
-  --ink2:#3A3630;
-  --mid:#7A7468;
-  --border:#E2DDD6;
+  --ink:#111010;
+  --ink2:#2E2B28;
+  --mid:#6B6560;
+  --border:#E0DBD4;
   --accent:#D4521A;
   --accent2:#E8683A;
   --accent-light:#FEF0E8;
-  --gold:#C8A84B;
+  --accent-dark:#A83A0A;
   --green:#1E7A48;
   --fh:'Barlow Condensed',sans-serif;
   --fb:'Plus Jakarta Sans',sans-serif;
-  --r:12px;
-  --shadow:0 2px 16px rgba(0,0,0,.08);
-  --shadow-lg:0 8px 40px rgba(0,0,0,.14);
+  --r:10px;
+  --shadow:0 2px 12px rgba(0,0,0,.07);
+  --shadow-lg:0 12px 48px rgba(0,0,0,.14);
 }
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:var(--fb);font-size:16px;line-height:1.6}
+body{background:var(--bg);color:var(--ink);font-family:var(--fb);font-size:16px;line-height:1.6;overflow-x:hidden}
 
-/* ── TOPBAR ── */
-.topbar{background:var(--accent);color:#fff;text-align:center;padding:.5rem 1rem;font-size:.8rem;font-weight:600;letter-spacing:.04em}
+.topbar{background:var(--ink);color:#fff;text-align:center;padding:.55rem 1rem;font-size:.78rem;font-weight:600;letter-spacing:.05em}
+.topbar em{color:var(--accent2);font-style:normal}
 
-/* ── NAV ── */
-nav{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:300;box-shadow:0 1px 8px rgba(0,0,0,.06)}
-.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:68px;padding:0 2rem}
-.nav-logo{font-family:var(--fh);font-size:1.8rem;font-weight:900;color:var(--ink);text-decoration:none;letter-spacing:.02em}
+nav{background:var(--white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:400;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:70px;padding:0 2rem}
+.nav-logo{font-family:var(--fh);font-size:1.9rem;font-weight:900;color:var(--ink);text-decoration:none;letter-spacing:.02em}
 .nav-logo em{color:var(--accent);font-style:normal}
-.nav-links{display:flex;gap:1.75rem;list-style:none}
-.nav-links a{color:var(--mid);font-size:.88rem;text-decoration:none;font-weight:600;transition:color .2s}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{color:var(--mid);font-size:.85rem;text-decoration:none;font-weight:600;letter-spacing:.02em;transition:color .2s}
 .nav-links a:hover{color:var(--accent)}
-.nav-right{display:flex;align-items:center;gap:1rem}
-.cart-btn{display:flex;align-items:center;gap:.5rem;background:var(--ink);color:#fff;border:none;padding:.55rem 1.25rem;border-radius:8px;font-family:var(--fb);font-weight:700;font-size:.88rem;cursor:pointer;transition:background .2s;position:relative}
+.nav-right{display:flex;align-items:center;gap:.75rem}
+.cart-btn{display:flex;align-items:center;gap:.5rem;background:var(--ink);color:#fff;border:none;padding:.6rem 1.4rem;border-radius:8px;font-family:var(--fb);font-weight:700;font-size:.85rem;cursor:pointer;transition:background .2s}
 .cart-btn:hover{background:var(--accent)}
-.cart-count{background:var(--accent);color:#fff;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:800;margin-left:.2rem}
+.cart-count{background:var(--accent);color:#fff;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:.7rem;font-weight:800}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:.5rem}
+.hamburger span{display:block;width:22px;height:2px;background:var(--ink);border-radius:2px}
 
-/* ── HERO ── */
-.hero{background:var(--white);padding:4rem 2rem;border-bottom:1px solid var(--border)}
-.hero-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
-.hero-tag{display:inline-flex;align-items:center;gap:.4rem;background:var(--accent-light);color:var(--accent);border-radius:20px;padding:.3rem .9rem;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:1rem}
-.hero h1{font-family:var(--fh);font-size:clamp(2.8rem,5vw,4.5rem);font-weight:900;line-height:.95;color:var(--ink);margin-bottom:1rem}
-.hero h1 em{color:var(--accent);font-style:normal;display:block}
-.hero-lead{font-size:1rem;color:var(--mid);max-width:400px;line-height:1.75;margin-bottom:1.75rem}
-.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-bottom:1.75rem}
-.btn-accent{background:var(--accent);color:#fff;border:none;padding:.8rem 2rem;border-radius:8px;font-family:var(--fb);font-weight:700;font-size:.95rem;cursor:pointer;text-decoration:none;display:inline-block;transition:background .2s}
-.btn-accent:hover{background:#B83E0E}
-.btn-outline{background:transparent;color:var(--ink);border:1.5px solid var(--border);padding:.8rem 1.75rem;border-radius:8px;font-family:var(--fb);font-weight:700;font-size:.95rem;cursor:pointer;text-decoration:none;display:inline-block;transition:all .2s}
-.btn-outline:hover{border-color:var(--accent);color:var(--accent)}
+/* HERO */
+.hero{background:var(--ink);color:#fff;padding:5rem 2rem 4rem;overflow:hidden;position:relative}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 70% 50%,rgba(212,82,26,.18) 0%,transparent 65%)}
+.hero-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;position:relative;z-index:1}
+.hero-tag{display:inline-flex;align-items:center;gap:.4rem;background:rgba(212,82,26,.2);color:var(--accent2);border:1px solid rgba(212,82,26,.3);border-radius:20px;padding:.3rem .9rem;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin-bottom:1.25rem}
+.hero h1{font-family:var(--fh);font-size:clamp(3rem,5.5vw,5rem);font-weight:900;line-height:.93;color:#fff;margin-bottom:1.25rem}
+.hero h1 em{color:var(--accent2);font-style:normal;display:block}
+.hero-lead{font-size:1rem;color:rgba(255,255,255,.65);max-width:420px;line-height:1.75;margin-bottom:2rem}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-bottom:2rem}
+.btn-accent{background:var(--accent);color:#fff;border:none;padding:.85rem 2.2rem;border-radius:8px;font-family:var(--fb);font-weight:700;font-size:.92rem;cursor:pointer;text-decoration:none;display:inline-block;transition:background .2s}
+.btn-accent:hover{background:var(--accent-dark)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.25);padding:.85rem 1.75rem;border-radius:8px;font-family:var(--fb);font-weight:700;font-size:.92rem;cursor:pointer;text-decoration:none;display:inline-block;transition:all .2s}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
 .hero-chips{display:flex;flex-wrap:wrap;gap:.5rem}
-.chip-proof{background:var(--bg);border:1px solid var(--border);border-radius:20px;padding:.3rem .8rem;font-size:.78rem;font-weight:600;color:var(--ink2);display:flex;align-items:center;gap:.3rem}
-.chip-proof::before{content:'✓';color:var(--green)}
-/* Hero grid images */
-.hero-imgs{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
-.hero-img-card{border-radius:var(--r);overflow:hidden;cursor:pointer;position:relative;aspect-ratio:3/4;background:var(--bg)}
-.hero-img-card img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
-.hero-img-card:hover img{transform:scale(1.05)}
-.hero-img-card svg{width:100%;height:100%;padding:1.5rem}
-.hero-img-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.65) 0%,transparent 55%)}
-.hero-img-info{position:absolute;bottom:0;left:0;right:0;padding:.75rem 1rem}
-.hero-img-info .hin{font-family:var(--fh);font-weight:800;font-size:.95rem;color:#fff;text-transform:uppercase;letter-spacing:.04em}
-.hero-img-info .hip{font-size:.78rem;color:var(--accent2);font-weight:600}
+.hchip{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:.3rem .85rem;font-size:.77rem;font-weight:600;color:rgba(255,255,255,.75);display:flex;align-items:center;gap:.35rem}
+.hchip::before{content:'✓';color:var(--accent2)}
+.hero-visual{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:.75rem}
+.hero-card{border-radius:12px;overflow:hidden;position:relative;background:#1E1C1A}
+.hero-card:first-child{grid-row:1/3}
+.hero-card img{width:100%;height:100%;object-fit:cover;display:block;object-position:top center}
+.hero-card:first-child img{object-fit:cover;min-height:340px}
+.hc-label{position:absolute;bottom:0;left:0;right:0;padding:.75rem 1rem;background:linear-gradient(to top,rgba(0,0,0,.85),transparent)}
+.hc-name{font-family:var(--fh);font-weight:800;font-size:.9rem;color:#fff;letter-spacing:.04em;text-transform:uppercase}
+.hc-price{font-size:.78rem;color:var(--accent2);font-weight:600}
 
-/* ── USP STRIP ── */
-.usp-strip{background:var(--bg);border-bottom:1px solid var(--border);padding:.85rem 2rem}
+.usp-strip{background:var(--white);border-bottom:1px solid var(--border);padding:.9rem 2rem}
 .usp-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-around;flex-wrap:wrap;gap:.5rem}
-.usp-item{display:flex;align-items:center;gap:.5rem;font-size:.83rem;font-weight:600;color:var(--ink2)}
-.usp-item span{color:var(--accent);font-size:1rem}
+.usp-item{display:flex;align-items:center;gap:.6rem;font-size:.82rem;font-weight:600;color:var(--ink2)}
+.usp-icon{font-size:1.1rem}
 
-/* ── SECTIONS ── */
-section{padding:4.5rem 2rem}
+section{padding:5rem 2rem}
 .container{max-width:1200px;margin:0 auto}
-.section-eyebrow{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin-bottom:.4rem}
-.section-title{font-family:var(--fh);font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;color:var(--ink);margin-bottom:.5rem;line-height:1}
-.section-sub{font-size:.95rem;color:var(--mid);margin-bottom:2.5rem;max-width:500px}
+.section-eyebrow{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--accent);margin-bottom:.5rem}
+.section-title{font-family:var(--fh);font-size:clamp(1.9rem,4vw,3rem);font-weight:900;color:var(--ink);margin-bottom:.5rem;line-height:1}
+.section-sub{font-size:.93rem;color:var(--mid);margin-bottom:2.75rem;max-width:520px;line-height:1.7}
 
-/* ── HOW IT WORKS ── */
+/* PRODUCTS */
+#produkter{background:var(--bg)}
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2.25rem}
+.filter-btn{padding:.4rem 1.1rem;border:1.5px solid var(--border);border-radius:20px;background:var(--white);font-size:.8rem;font-weight:600;cursor:pointer;color:var(--mid);transition:all .2s;font-family:var(--fb)}
+.filter-btn.active,.filter-btn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.5rem}
+.product-card{background:var(--white);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);transition:box-shadow .25s,transform .25s;cursor:pointer}
+.product-card:hover{box-shadow:var(--shadow-lg);transform:translateY(-3px)}
+.product-img{position:relative;background:#F0EDE8;aspect-ratio:1/1;overflow:hidden}
+.product-img img{width:100%;height:100%;object-fit:contain;object-position:center;padding:1rem;transition:transform .4s}
+.product-card:hover .product-img img{transform:scale(1.04)}
+.product-badge{position:absolute;top:.75rem;left:.75rem;background:var(--accent);color:#fff;border-radius:6px;padding:.2rem .6rem;font-size:.7rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;z-index:1}
+.product-body{padding:1.25rem}
+.product-name{font-family:var(--fh);font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.02em;text-transform:uppercase;margin-bottom:.2rem}
+.product-desc{font-size:.8rem;color:var(--mid);margin-bottom:.85rem;line-height:1.5}
+.product-placements{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:1rem}
+.placement-tag{background:var(--accent-light);color:var(--accent);border-radius:5px;padding:.18rem .55rem;font-size:.7rem;font-weight:700}
+.product-price{font-family:var(--fh);font-size:1.6rem;font-weight:900;color:var(--ink)}
+.product-price-from{font-size:.78rem;font-weight:400;color:var(--mid);font-family:var(--fb)}
+.product-footer{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;gap:.5rem}
+.btn-add{background:var(--accent);color:#fff;border:none;padding:.65rem 1.25rem;border-radius:8px;font-family:var(--fb);font-weight:700;font-size:.82rem;cursor:pointer;transition:background .2s;flex:1}
+.btn-add:hover{background:var(--accent-dark)}
+
+/* PLACEMENTS */
+#placeringar{background:var(--white)}
+.placement-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1.5rem;margin-top:2rem}
+.placement-card{background:var(--bg);border-radius:12px;padding:1.75rem 1.25rem;text-align:center;border:1.5px solid var(--border)}
+.placement-icon{font-size:2.5rem;margin-bottom:.75rem;display:block}
+.placement-name{font-family:var(--fh);font-weight:800;font-size:1.05rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+.placement-desc{font-size:.8rem;color:var(--mid);line-height:1.55}
+.placement-size{display:inline-block;margin-top:.6rem;background:var(--accent-light);color:var(--accent);border-radius:5px;padding:.18rem .6rem;font-size:.72rem;font-weight:700}
+
+/* PRICING */
+#priser{background:var(--bg)}
+.price-table{width:100%;border-collapse:collapse;border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+.price-table th{background:var(--ink);color:#fff;padding:.85rem 1.25rem;text-align:left;font-size:.82rem;font-weight:700;letter-spacing:.04em}
+.price-table td{padding:.85rem 1.25rem;font-size:.88rem;border-bottom:1px solid var(--border);background:var(--white)}
+.price-table tr:last-child td{border-bottom:none}
+.price-table td:first-child{font-weight:600;color:var(--ink2)}
+.price-table td:nth-child(2){color:var(--accent);font-weight:700;font-family:var(--fh);font-size:1.05rem}
+.price-highlight td{background:var(--accent-light)!important;color:var(--accent-dark)!important}
+
+/* HOW IT WORKS */
 #hur{background:var(--white)}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
-.step{text-align:center;padding:1.5rem 1rem}
-.step-num{width:44px;height:44px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-weight:900;font-size:1.2rem;margin:0 auto 1rem}
-.step h4{font-weight:700;font-size:.95rem;margin-bottom:.35rem}
-.step p{font-size:.82rem;color:var(--mid);line-height:1.6}
+.step{text-align:center;padding:1.75rem 1.25rem}
+.step-num{width:48px;height:48px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-weight:900;font-size:1.3rem;margin:0 auto 1.25rem}
+.step h4{font-weight:700;font-size:.95rem;margin-bottom:.4rem;color:var(--ink)}
+.step p{font-size:.82rem;color:var(--mid);line-height:1.65}
 
-/* ── PRODUCTS ── */
-#produkter{background:var(--bg)}
-.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2rem}
-.filter-btn{padding:.4rem 1rem;border:1.5px solid var(--border);border-radius:20px;background:var(--white);font-size:.82rem;font-weight:600;cursor:pointer;color:var(--mid);transition:all .2s;font-family:var(--fb)}
-.filter-btn.active{background:var(--ink);color:#fff;border-color:var(--ink)}
-.products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.25rem}
-.product-card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--r);overflow:hidden;cursor:pointer;transition:all .25s}
-.product-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#C8C4BC}
-.product-img{height:220px;background:var(--bg);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
-.product-img img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
-.product-card:hover .product-img img{transform:scale(1.05)}
-.product-img svg{width:130px;height:130px}
-.prod-tag{position:absolute;top:10px;left:10px;background:var(--accent);color:#fff;font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:.2rem .55rem;border-radius:4px}
-.prod-tag.new-t{background:var(--green)}
-.prod-tag.brodyr{background:var(--gold);color:var(--ink)}
-.product-body{padding:1rem 1.1rem 1.25rem}
-.product-name{font-weight:700;font-size:.95rem;color:var(--ink);margin-bottom:.15rem}
-.product-desc{font-size:.78rem;color:var(--mid);line-height:1.5;margin-bottom:.6rem}
-.product-footer{display:flex;align-items:center;justify-content:space-between}
-.product-price{font-family:var(--fh);font-size:1.2rem;font-weight:800;color:var(--accent)}
-.product-price small{font-size:.7rem;color:var(--mid);font-family:var(--fb);font-weight:400}
-.add-btn{background:var(--ink);color:#fff;border:none;border-radius:6px;padding:.4rem .9rem;font-size:.78rem;font-weight:700;cursor:pointer;font-family:var(--fb);transition:background .2s}
-.add-btn:hover{background:var(--accent)}
-
-/* ── LIGHTBOX / MODAL ── */
-.overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:500;overflow-y:auto;padding:2rem 1rem}
-.overlay.open{display:flex;align-items:flex-start;justify-content:center}
-.modal{background:var(--white);border-radius:16px;max-width:860px;width:100%;margin:auto;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;box-shadow:var(--shadow-lg)}
-.modal-imgs{background:var(--bg);position:relative;min-height:400px;display:flex;align-items:center;justify-content:center}
-.modal-imgs img{width:100%;height:100%;object-fit:cover;cursor:zoom-in}
-.modal-imgs svg{width:160px;height:160px;padding:1rem}
-.modal-close{position:absolute;top:1rem;right:1rem;background:var(--white);border:1px solid var(--border);border-radius:50%;width:36px;height:36px;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:1.1rem;z-index:10;transition:background .2s}
-.modal-close:hover{background:var(--bg)}
-.modal-body{padding:2rem;overflow-y:auto;max-height:85vh}
-.modal-tag{display:inline-block;background:var(--accent-light);color:var(--accent);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:.2rem .6rem;border-radius:4px;margin-bottom:.75rem}
-.modal-name{font-family:var(--fh);font-size:1.8rem;font-weight:900;color:var(--ink);margin-bottom:.25rem;line-height:1;text-transform:uppercase}
-.modal-desc{font-size:.85rem;color:var(--mid);line-height:1.65;margin-bottom:1.25rem}
-.modal-price{font-family:var(--fh);font-size:2rem;font-weight:900;color:var(--accent);margin-bottom:1.25rem;line-height:1}
-.modal-price small{font-size:.9rem;color:var(--mid);font-family:var(--fb);font-weight:400}
-.opt-label{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--mid);margin-bottom:.4rem;display:block}
-.size-group{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1rem}
-.size-chip{padding:.35rem .75rem;border:1.5px solid var(--border);border-radius:6px;font-size:.82rem;font-weight:600;cursor:pointer;color:var(--mid);transition:all .15s;background:var(--white);font-family:var(--fb)}
-.size-chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
-.size-chip:hover:not(.active){border-color:var(--accent);color:var(--accent)}
-.qty-row{display:flex;align-items:center;gap:.75rem;margin-bottom:1rem}
-.qty-btn{width:36px;height:36px;border:1.5px solid var(--border);border-radius:6px;background:var(--white);font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:700;transition:all .2s}
-.qty-btn:hover{border-color:var(--accent);color:var(--accent)}
-.qty-display{font-weight:700;font-size:1rem;min-width:30px;text-align:center}
-.divider{height:1px;background:var(--border);margin:1rem 0}
-/* Upload in modal */
-.upload-zone{border:2px dashed var(--border);border-radius:8px;padding:1.5rem;text-align:center;cursor:pointer;transition:all .2s;background:var(--bg);position:relative;margin-bottom:.75rem}
-.upload-zone:hover{border-color:var(--accent);background:var(--accent-light)}
-.upload-zone input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
-.upload-zone .ut{font-weight:700;font-size:.85rem;color:var(--ink);margin-bottom:.2rem}
-.upload-zone .us{font-size:.75rem;color:var(--mid)}
-#modal-logo-preview{display:none;max-height:70px;margin:.5rem auto 0;border-radius:4px}
-.modal-notes{width:100%;padding:.6rem .85rem;border:1.5px solid var(--border);border-radius:6px;font-family:var(--fb);font-size:.88rem;resize:vertical;min-height:75px;outline:none;transition:border-color .2s}
-.modal-notes:focus{border-color:var(--accent)}
-.modal-add-btn{display:block;width:100%;padding:.9rem;background:var(--accent);color:#fff;border:none;border-radius:8px;font-family:var(--fb);font-weight:800;font-size:1rem;cursor:pointer;transition:background .2s;margin-top:1rem}
-.modal-add-btn:hover{background:#B83E0E}
-.modal-note{font-size:.72rem;color:var(--mid);text-align:center;margin-top:.5rem}
-/* Image lightbox */
-.img-lightbox{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:600;align-items:center;justify-content:center;cursor:zoom-out}
-.img-lightbox.open{display:flex}
-.img-lightbox img{max-width:90vw;max-height:90vh;object-fit:contain;border-radius:8px}
-.img-lightbox-close{position:absolute;top:1.5rem;right:1.5rem;color:#fff;font-size:2rem;cursor:pointer;line-height:1;opacity:.7;transition:opacity .2s}
-.img-lightbox-close:hover{opacity:1}
-
-/* ── CART DRAWER ── */
-.cart-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:400}
-.cart-overlay.open{display:block}
-.cart-drawer{position:fixed;top:0;right:0;bottom:0;width:400px;max-width:95vw;background:var(--white);box-shadow:-4px 0 24px rgba(0,0,0,.12);z-index:401;display:flex;flex-direction:column;transform:translateX(100%);transition:transform .3s}
-.cart-drawer.open{transform:translateX(0)}
-.cart-header{padding:1.5rem;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center}
-.cart-header h3{font-family:var(--fh);font-weight:900;font-size:1.2rem;text-transform:uppercase;letter-spacing:.04em}
-.cart-close{background:none;border:none;font-size:1.4rem;cursor:pointer;color:var(--mid);line-height:1}
-.cart-items{flex:1;overflow-y:auto;padding:1rem 1.5rem}
-.cart-empty-msg{text-align:center;color:var(--mid);font-size:.9rem;padding:3rem 0}
-.cart-item{display:flex;gap:.75rem;padding:.75rem 0;border-bottom:1px solid var(--border)}
-.cart-item-img{width:64px;height:64px;background:var(--bg);border-radius:6px;overflow:hidden;flex-shrink:0;display:flex;align-items:center;justify-content:center}
-.cart-item-img img{width:100%;height:100%;object-fit:cover}
-.cart-item-img svg{width:48px;height:48px}
-.cart-item-info{flex:1}
-.cart-item-name{font-weight:700;font-size:.9rem;color:var(--ink);margin-bottom:.15rem}
-.cart-item-details{font-size:.75rem;color:var(--mid);line-height:1.5}
-.cart-item-price{font-family:var(--fh);font-size:1.05rem;font-weight:800;color:var(--accent);white-space:nowrap}
-.cart-item-remove{background:none;border:none;color:#CCC;cursor:pointer;font-size:.9rem;padding:.2rem;transition:color .2s;margin-left:.25rem}
-.cart-item-remove:hover{color:#C0392B}
-.cart-footer{padding:1.5rem;border-top:1px solid var(--border)}
-.cart-total-row{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1rem}
-.cart-total-label{font-weight:600;color:var(--mid);font-size:.9rem}
-.cart-total-price{font-family:var(--fh);font-size:1.8rem;font-weight:900;color:var(--accent)}
-.checkout-btn{display:block;width:100%;padding:.9rem;background:var(--accent);color:#fff;border:none;border-radius:8px;font-family:var(--fb);font-weight:800;font-size:1rem;cursor:pointer;transition:background .2s;text-align:center}
-.checkout-btn:hover{background:#B83E0E}
-.checkout-btn:disabled{background:#CCC;cursor:not-allowed}
-
-/* ── CHECKOUT MODAL ── */
-.checkout-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:500;overflow-y:auto;padding:2rem 1rem}
-.checkout-overlay.open{display:flex;align-items:flex-start;justify-content:center}
-.checkout-modal{background:var(--white);border-radius:16px;max-width:560px;width:100%;margin:auto;padding:2.5rem;box-shadow:var(--shadow-lg)}
-.checkout-modal h3{font-family:var(--fh);font-size:1.6rem;font-weight:900;text-transform:uppercase;margin-bottom:.25rem}
-.checkout-modal .sub{font-size:.85rem;color:var(--mid);margin-bottom:1.5rem}
-.form-group{margin-bottom:1rem}
-.form-label{display:block;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--mid);margin-bottom:.35rem}
-.form-input{width:100%;padding:.65rem .9rem;border:1.5px solid var(--border);border-radius:6px;font-family:var(--fb);font-size:.9rem;color:var(--ink);background:var(--bg);outline:none;transition:border-color .2s}
-.form-input:focus{border-color:var(--accent);background:var(--white)}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
-.order-summary-box{background:var(--bg);border-radius:8px;padding:1rem;margin-bottom:1.25rem;font-size:.83rem;color:var(--mid);line-height:1.8}
-.order-summary-box strong{color:var(--ink)}
-.submit-order-btn{display:block;width:100%;padding:1rem;background:var(--accent);color:#fff;border:none;border-radius:8px;font-family:var(--fb);font-weight:800;font-size:1rem;cursor:pointer;transition:background .2s;margin-top:.5rem}
-.submit-order-btn:hover{background:#B83E0E}
-.submit-order-btn:disabled{background:#CCC;cursor:not-allowed}
-.checkout-note{font-size:.72rem;color:var(--mid);text-align:center;margin-top:.6rem}
-.checkout-back{background:none;border:none;color:var(--mid);font-size:.85rem;cursor:pointer;margin-bottom:1.25rem;display:flex;align-items:center;gap:.3rem;font-family:var(--fb)}
-.checkout-back:hover{color:var(--accent)}
-
-/* ── SUCCESS ── */
-.success-box{display:none;background:#E8F5EE;border:1px solid #A3D9B8;border-radius:8px;padding:2rem;text-align:center;margin-top:1rem}
-.success-box .si{font-size:2.5rem;margin-bottom:.5rem}
-.success-box h4{color:var(--green);font-weight:800;font-size:1.1rem;margin-bottom:.3rem}
-.success-box p{color:#2D6A42;font-size:.85rem}
-
-/* ── DEKALER ── */
-#dekaler{background:var(--white)}
-.dekal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem}
-.dekal-card{background:var(--bg);border:1.5px solid var(--border);border-radius:var(--r);padding:1.5rem;transition:all .25s}
-.dekal-card:hover{border-color:#C8C4BC;box-shadow:var(--shadow)}
-.dekal-icon{font-size:2rem;margin-bottom:.75rem}
-.dekal-name{font-family:var(--fh);font-weight:800;font-size:1.05rem;text-transform:uppercase;letter-spacing:.04em;color:var(--ink);margin-bottom:.3rem}
-.dekal-desc{font-size:.8rem;color:var(--mid);line-height:1.55;margin-bottom:1rem}
-.dekal-sizes{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem}
-.dekal-size{background:var(--white);border:1px solid var(--border);padding:.5rem .3rem;text-align:center;border-radius:6px;cursor:pointer;transition:border-color .2s}
-.dekal-size:hover{border-color:var(--accent)}
-.dekal-size .ds{font-size:.7rem;font-weight:700;color:var(--mid);display:block;text-transform:uppercase}
-.dekal-size .dp{font-family:var(--fh);font-size:.95rem;font-weight:800;color:var(--accent);display:block;margin-top:.1rem}
-.dekal-size.na{opacity:.3;pointer-events:none}
-.dekal-note{font-size:.72rem;color:var(--mid);margin-top:.75rem}
-
-/* ── FAQ ── */
+/* FAQ */
 #faq{background:var(--bg)}
-.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.faq-item{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:1.5rem;transition:border-color .2s}
-.faq-item:hover{border-color:#C8C4BC}
-.faq-q{font-weight:700;font-size:.92rem;color:var(--ink);margin-bottom:.4rem}
-.faq-a{font-size:.83rem;color:var(--mid);line-height:1.65}
+.faq-list{max-width:720px}
+.faq-item{background:var(--white);border-radius:10px;margin-bottom:.75rem;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{padding:1.1rem 1.5rem;font-weight:700;font-size:.92rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;color:var(--ink)}
+.faq-q::after{content:'+';font-size:1.3rem;color:var(--accent);font-weight:300;transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.5rem;font-size:.88rem;color:var(--mid);line-height:1.75}
+.faq-item.open .faq-a{max-height:200px;padding:0 1.5rem 1.25rem}
 
-/* ── FOOTER ── */
-footer{background:var(--ink);padding:3rem 2rem;color:#5A5448;text-align:center}
-.footer-logo{font-family:var(--fh);font-size:1.6rem;font-weight:900;color:#DED9D0;margin-bottom:.5rem}
-.footer-logo em{color:var(--accent);font-style:normal}
-footer p{font-size:.8rem}
-footer a{color:#7A7468;text-decoration:none}
-footer a:hover{color:var(--accent)}
+/* CONTACT */
+#kontakt{background:var(--ink);color:#fff}
+#kontakt .section-eyebrow{color:var(--accent2)}
+#kontakt .section-title{color:#fff}
+#kontakt .section-sub{color:rgba(255,255,255,.6)}
+.contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.contact-info{display:flex;flex-direction:column;gap:1.5rem}
+.contact-point{display:flex;align-items:flex-start;gap:.85rem}
+.cp-icon{width:40px;height:40px;background:rgba(255,255,255,.08);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
+.cp-label{font-size:.75rem;color:rgba(255,255,255,.45);font-weight:600;text-transform:uppercase;letter-spacing:.08em;margin-bottom:.15rem}
+.cp-val{font-size:.93rem;font-weight:600;color:#fff}
+.cp-val a{color:var(--accent2);text-decoration:none}
+.order-form{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:2rem}
+.form-row{margin-bottom:1.1rem}
+.form-row label{display:block;font-size:.78rem;font-weight:700;color:rgba(255,255,255,.55);text-transform:uppercase;letter-spacing:.07em;margin-bottom:.4rem}
+.form-row input,.form-row textarea,.form-row select{width:100%;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.12);border-radius:8px;padding:.75rem 1rem;color:#fff;font-family:var(--fb);font-size:.9rem;outline:none;transition:border .2s}
+.form-row input::placeholder,.form-row textarea::placeholder{color:rgba(255,255,255,.3)}
+.form-row input:focus,.form-row textarea:focus,.form-row select:focus{border-color:var(--accent2)}
+.form-row select option{background:#2a2520;color:#fff}
+.form-row textarea{resize:vertical;min-height:100px}
+.form-submit{width:100%;background:var(--accent);color:#fff;border:none;padding:.9rem;border-radius:8px;font-family:var(--fb);font-weight:700;font-size:.95rem;cursor:pointer;transition:background .2s;margin-top:.5rem}
+.form-submit:hover{background:var(--accent-dark)}
+#form-status{margin-top:.75rem;font-size:.85rem;text-align:center;min-height:1.5rem;color:var(--accent2)}
+
+/* CART */
+.cart-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:800;opacity:0;pointer-events:none;transition:opacity .3s;backdrop-filter:blur(2px)}
+.cart-overlay.open{opacity:1;pointer-events:all}
+.cart-drawer{position:fixed;top:0;right:0;bottom:0;width:420px;max-width:95vw;background:var(--white);z-index:900;transform:translateX(100%);transition:transform .35s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;box-shadow:-8px 0 40px rgba(0,0,0,.18)}
+.cart-drawer.open{transform:translateX(0)}
+.cart-head{padding:1.5rem 1.75rem;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between}
+.cart-head h3{font-family:var(--fh);font-weight:900;font-size:1.3rem;text-transform:uppercase;letter-spacing:.04em}
+.cart-close{background:none;border:none;cursor:pointer;font-size:1.5rem;color:var(--mid);padding:.25rem;line-height:1}
+.cart-items{flex:1;overflow-y:auto;padding:1.25rem 1.75rem}
+.cart-empty{text-align:center;color:var(--mid);padding:3rem 0;font-size:.9rem}
+.cart-item{display:grid;grid-template-columns:60px 1fr auto;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--border);align-items:start}
+.ci-img{width:60px;height:60px;background:var(--bg);border-radius:8px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.ci-img img{width:100%;height:100%;object-fit:contain;padding:4px}
+.ci-name{font-weight:700;font-size:.88rem;color:var(--ink);margin-bottom:.2rem}
+.ci-detail{font-size:.77rem;color:var(--mid)}
+.ci-qty{display:flex;align-items:center;gap:.5rem;margin-top:.5rem}
+.qty-btn{width:24px;height:24px;border-radius:50%;border:1.5px solid var(--border);background:none;cursor:pointer;font-size:.9rem;color:var(--ink);display:flex;align-items:center;justify-content:center;transition:all .2s}
+.qty-btn:hover{border-color:var(--accent);color:var(--accent)}
+.ci-qty span{font-weight:700;font-size:.9rem;min-width:1.5rem;text-align:center}
+.ci-price{font-family:var(--fh);font-weight:800;font-size:1.1rem;color:var(--ink)}
+.ci-remove{background:none;border:none;cursor:pointer;color:var(--mid);font-size:.9rem;padding:.2rem;transition:color .2s}
+.ci-remove:hover{color:var(--accent)}
+.cart-foot{padding:1.5rem 1.75rem;border-top:1px solid var(--border)}
+.cart-total{display:flex;justify-content:space-between;align-items:center;margin-bottom:1.25rem}
+.cart-total .label{font-weight:700;font-size:.9rem;color:var(--mid)}
+.cart-total .amount{font-family:var(--fh);font-weight:900;font-size:1.6rem;color:var(--ink)}
+.btn-checkout{width:100%;background:var(--accent);color:#fff;border:none;padding:.95rem;border-radius:8px;font-family:var(--fb);font-weight:700;font-size:.95rem;cursor:pointer;transition:background .2s;margin-bottom:.75rem}
+.btn-checkout:hover{background:var(--accent-dark)}
+.cart-note{font-size:.75rem;color:var(--mid);text-align:center;line-height:1.5}
+
+/* MODAL */
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:800;opacity:0;pointer-events:none;transition:opacity .3s;backdrop-filter:blur(3px)}
+.modal-overlay.open{opacity:1;pointer-events:all}
+.modal{position:fixed;top:50%;left:50%;transform:translate(-50%,-44%);width:min(680px,95vw);max-height:90vh;overflow-y:auto;background:var(--white);border-radius:16px;z-index:900;box-shadow:0 24px 80px rgba(0,0,0,.22);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s}
+.modal.open{opacity:1;pointer-events:all;transform:translate(-50%,-50%)}
+.modal-inner{padding:2.25rem}
+.modal-close{position:absolute;top:1rem;right:1rem;background:var(--bg);border:none;border-radius:50%;width:36px;height:36px;cursor:pointer;font-size:1.1rem;color:var(--mid);display:flex;align-items:center;justify-content:center}
+.modal-img{width:100%;aspect-ratio:16/9;background:var(--bg);border-radius:10px;overflow:hidden;margin-bottom:1.25rem;display:flex;align-items:center;justify-content:center}
+.modal-img img{max-height:200px;object-fit:contain}
+.modal-name{font-family:var(--fh);font-weight:900;font-size:1.8rem;text-transform:uppercase;letter-spacing:.03em;margin-bottom:.25rem}
+.modal-price{font-family:var(--fh);font-size:2rem;font-weight:900;color:var(--accent);margin-bottom:.5rem}
+.modal-desc{font-size:.88rem;color:var(--mid);line-height:1.75;margin-bottom:1.5rem}
+.modal-placements h4,.modal-sizes h4,.modal-qty h4{font-weight:700;font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--mid);margin-bottom:.6rem}
+.placement-opts{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.25rem}
+.placement-opt{padding:.4rem .9rem;border:1.5px solid var(--border);border-radius:7px;font-size:.8rem;font-weight:600;cursor:pointer;transition:all .2s;background:var(--white)}
+.placement-opt.selected{border-color:var(--accent);background:var(--accent-light);color:var(--accent)}
+.size-opts{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.25rem}
+.size-opt{width:44px;height:44px;border:1.5px solid var(--border);border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:.82rem;font-weight:700;cursor:pointer;transition:all .2s;background:var(--white)}
+.size-opt.selected{border-color:var(--accent);background:var(--accent);color:#fff}
+.qty-row{display:flex;align-items:center;gap:1rem;margin-bottom:1.5rem}
+.qty-ctrl{display:flex;align-items:center;gap:.75rem}
+.qty-ctrl button{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--border);background:var(--white);cursor:pointer;font-size:1.1rem;color:var(--ink);transition:all .2s;display:flex;align-items:center;justify-content:center}
+.qty-ctrl button:hover{border-color:var(--accent);color:var(--accent)}
+.qty-ctrl span{font-weight:700;font-size:1rem;min-width:2rem;text-align:center}
+.qty-bulk{font-size:.78rem;color:var(--green);font-weight:600}
+.btn-add-modal{width:100%;background:var(--accent);color:#fff;border:none;padding:1rem;border-radius:8px;font-family:var(--fb);font-weight:700;font-size:.95rem;cursor:pointer;transition:background .2s}
+.btn-add-modal:hover{background:var(--accent-dark)}
+
+footer{background:#0E0D0C;color:rgba(255,255,255,.45);padding:2.5rem 2rem}
+.foot-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.foot-logo{font-family:var(--fh);font-size:1.4rem;font-weight:900;color:rgba(255,255,255,.8)}
+.foot-logo em{color:var(--accent2);font-style:normal}
+.foot-links{display:flex;gap:1.5rem;flex-wrap:wrap}
+.foot-links a{color:rgba(255,255,255,.4);font-size:.8rem;text-decoration:none;transition:color .2s}
+.foot-links a:hover{color:var(--accent2)}
+.foot-copy{font-size:.75rem;width:100%;text-align:center;margin-top:.75rem;padding-top:.75rem;border-top:1px solid rgba(255,255,255,.07)}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.reveal.visible{opacity:1;transform:none}
 
 @media(max-width:900px){
-  .hero-inner,.modal{grid-template-columns:1fr}
-  .modal-imgs{min-height:250px}
-  .steps{grid-template-columns:1fr 1fr}
-  .faq-grid{grid-template-columns:1fr}
-  .nav-links{display:none}
-  .nav-inner{padding:0 1rem}
-  section{padding:3rem 1.25rem}
-  .cart-drawer{width:100%}
-  .hero-inner{gap:2rem}
-  .hero-imgs{display:none}
+  .nav-links{display:none}.hamburger{display:flex}
+  .hero-inner{grid-template-columns:1fr;gap:3rem}
+  .hero-visual{order:-1}
+  .hero h1{font-size:2.8rem}
+  .steps{grid-template-columns:1fr 1fr;gap:1rem}
+  .contact-wrap{grid-template-columns:1fr;gap:2rem}
 }
-
-/* ── INSPIRATION GALLERY ── */
-#inspiration{background:var(--white)}
-.insp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem}
-.insp-card{border-radius:var(--r);overflow:hidden;position:relative;aspect-ratio:1/1;cursor:pointer;background:#1A1814}
-.insp-card img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
-.insp-card:hover img{transform:scale(1.06)}
-.insp-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.7) 0%,transparent 55%);opacity:0;transition:opacity .3s}
-.insp-card:hover .insp-overlay{opacity:1}
-.insp-label{position:absolute;bottom:0;left:0;right:0;padding:1rem;color:#fff;font-family:var(--fh);font-weight:800;font-size:1rem;text-transform:uppercase;letter-spacing:.04em;transform:translateY(8px);transition:transform .3s;opacity:0}
-.insp-card:hover .insp-label{transform:translateY(0);opacity:1}
-/* Tryggman section */
-#tryggman-section{background:#1A1814}
-.tryggman-text h2{color:#fff}
-.tryggman-text p{color:#9A9488}
-.tryggman-text .section-eyebrow{color:var(--accent2)}
-.tryggman-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:center}
-.tryggman-text h2{font-family:var(--fh);font-size:clamp(2rem,4vw,3rem);font-weight:900;line-height:1;margin-bottom:.75rem}
-.tryggman-text h2 em{color:var(--accent);font-style:normal}
-.tryggman-text p{font-size:.95rem;color:var(--mid);line-height:1.75;margin-bottom:1.5rem}
-.tryggman-imgs{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
-.tryggman-img{border-radius:var(--r);overflow:hidden;aspect-ratio:3/4;background:#111}
-.tryggman-img img{width:100%;height:100%;object-fit:contain}
-@media(max-width:768px){.tryggman-grid{grid-template-columns:1fr}}
+@media(max-width:600px){
+  section{padding:3.5rem 1.25rem}
+  .steps{grid-template-columns:1fr}
+  .product-grid{grid-template-columns:1fr 1fr}
+  .nav-inner{height:60px;padding:0 1.25rem}
+  .hero{padding:3.5rem 1.25rem 3rem}
+  .hero h1{font-size:2.4rem}
+  .usp-inner{flex-direction:column;gap:.75rem;align-items:flex-start}
+}
 </style>
 </head>
 <body>
 
-<div class="topbar">Klädtryck från 1 plagg · Korrektur ingår alltid · Leverans 5–8 dagar</div>
+<div class="topbar">🚚 Snabb leverans &nbsp;·&nbsp; <em>Mockup ingår alltid</em> &nbsp;·&nbsp; Tryck från 1 plagg</div>
 
 <nav>
   <div class="nav-inner">
-    <a class="nav-logo" href="#"><em>ÖNSKE</em>TRYCK</a>
+    <a class="nav-logo" href="#"><em>Önske</em>tryck</a>
     <ul class="nav-links">
-      <li><a href="#produkter">Kläder</a></li>
-      <li><a href="#dekaler">Dekaler</a></li>
-      <li><a href="#hur">Hur det funkar</a></li>
-      <li><a href="#inspiration">Inspiration</a></li>
+      <li><a href="#produkter">Produkter</a></li>
+      <li><a href="#placeringar">Placeringar</a></li>
+      <li><a href="#priser">Priser</a></li>
+      <li><a href="#hur">Hur det fungerar</a></li>
       <li><a href="#faq">FAQ</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
     </ul>
     <div class="nav-right">
-      <button class="cart-btn" onclick="toggleCart()">
-        🛒 Varukorg
-        <span class="cart-count" id="nav-cart-count">0</span>
-      </button>
+      <button class="cart-btn" onclick="toggleCart()">🛒 Varukorg <span class="cart-count" id="cart-count">0</span></button>
+      <div class="hamburger" onclick="toggleMenu(this)"><span></span><span></span><span></span></div>
     </div>
   </div>
 </nav>
 
-<!-- HERO -->
-<div class="hero">
+<section class="hero">
   <div class="hero-inner">
     <div>
-      <div class="hero-tag">✦ Från ett enda plagg</div>
-      <h1>Ditt tryck,<br><em>dina regler.</em></h1>
-      <p class="hero-lead">Beställ klädtryck med din logga — inget minimikrav. Välj plagg, ladda upp din logga och vi levererar inom en vecka.</p>
+      <div class="hero-tag">✦ Klädtryck på dina villkor</div>
+      <h1>Tryck din<em>logga på kläder</em></h1>
+      <p class="hero-lead">Softshell-jackor, sweatshirts, kepsar, mössor och mer — med din design. Du beställer, vi skapar en mockup, du godkänner, vi trycker. Redan från 1 plagg.</p>
       <div class="hero-actions">
-        <a class="btn-accent" href="#produkter">Välj plagg →</a>
-        <a class="btn-outline" href="#hur">Hur det funkar</a>
+        <a class="btn-accent" href="#produkter">Se produkter</a>
+        <a class="btn-ghost" href="#kontakt">Skicka förfrågan</a>
       </div>
       <div class="hero-chips">
-        <span class="chip-proof">Inget minimikrav</span>
-        <span class="chip-proof">Korrektur ingår</span>
-        <span class="chip-proof">5–8 dagars leverans</span>
-        <span class="chip-proof">Nöjd-kund-garanti</span>
+        <span class="hchip">Från 1 plagg</span>
+        <span class="hchip">Mockup ingår</span>
+        <span class="hchip">Snabb leverans</span>
+        <span class="hchip">Mängdrabatt</span>
       </div>
     </div>
-    <div class="hero-imgs" id="hero-imgs"></div>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <img src="images/softshell-jacka.webp" alt="Softshell-jacka med tryck" loading="eager">
+        <div class="hc-label"><div class="hc-name">Softshell-jacka</div><div class="hc-price">från 949 kr</div></div>
+      </div>
+      <div class="hero-card">
+        <img src="images/sweatshirt.png" alt="Sweatshirt med tryck" loading="eager">
+        <div class="hc-label"><div class="hc-name">Sweatshirt</div><div class="hc-price">från 329 kr</div></div>
+      </div>
+      <div class="hero-card">
+        <img src="images/keps-baseball.png" alt="Keps med tryck" loading="eager">
+        <div class="hc-label"><div class="hc-name">Keps</div><div class="hc-price">från 229 kr</div></div>
+      </div>
+    </div>
   </div>
-</div>
+</section>
 
 <div class="usp-strip">
   <div class="usp-inner">
-    <div class="usp-item"><span>✓</span> Beställ från 1 plagg</div>
-    <div class="usp-item"><span>✓</span> Digitalt korrektur alltid</div>
-    <div class="usp-item"><span>✓</span> Textilvinyl & lasertransfer</div>
-    <div class="usp-item"><span>✓</span> Brodyr på kepsar</div>
-    <div class="usp-item"><span>✓</span> Tryckt i Sverige</div>
+    <div class="usp-item"><span class="usp-icon">📦</span> Beställ från 1 plagg</div>
+    <div class="usp-item"><span class="usp-icon">🎨</span> Mockup innan tryck</div>
+    <div class="usp-item"><span class="usp-icon">🚀</span> Snabb leverans i Sverige</div>
+    <div class="usp-item"><span class="usp-icon">💰</span> Mängdrabatt från 5 st</div>
+    <div class="usp-item"><span class="usp-icon">📞</span> Personlig service</div>
   </div>
 </div>
 
-<!-- HUR -->
-<section id="hur">
-  <div class="container">
-    <p class="section-eyebrow">Processen</p>
-    <h2 class="section-title">Fyra steg till färdigt plagg</h2>
-    <p class="section-sub">Enkelt och utan krångel — du behöver bara en logga och en idé.</p>
-    <div class="steps">
-      <div class="step"><div class="step-num">1</div><h4>Välj plagg</h4><p>Klicka på en produkt, välj storlek och antal direkt i produktvyn.</p></div>
-      <div class="step"><div class="step-num">2</div><h4>Ladda upp loggan</h4><p>PNG, SVG, PDF eller AI. Bifoga direkt i beställningen.</p></div>
-      <div class="step"><div class="step-num">3</div><h4>Godkänn korrektur</h4><p>Vi skickar ett digitalt korrektur inom 24h innan vi trycker.</p></div>
-      <div class="step"><div class="step-num">4</div><h4>Leverans</h4><p>5–8 arbetsdagar. Express 2–3 dagar mot tillägg.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- PRODUKTER -->
 <section id="produkter">
   <div class="container">
-    <p class="section-eyebrow">Sortiment</p>
-    <h2 class="section-title">Välj ditt plagg</h2>
-    <p class="section-sub">Klicka på ett plagg för att se detaljer, välja storlek och lägga till i varukorgen</p>
-    <div class="filter-bar">
-      <button class="filter-btn active" onclick="filterProducts('all',this)">Alla</button>
-      <button class="filter-btn" onclick="filterProducts('tshirt',this)">T-shirts</button>
-      <button class="filter-btn" onclick="filterProducts('hoodie',this)">Hoodies</button>
-      <button class="filter-btn" onclick="filterProducts('jacket',this)">Jackor</button>
-      <button class="filter-btn" onclick="filterProducts('accessory',this)">Accessoarer</button>
-      <button class="filter-btn" onclick="filterProducts('other',this)">Övrigt</button>
+    <div class="reveal">
+      <div class="section-eyebrow">Sortiment</div>
+      <h2 class="section-title">Välj ditt plagg</h2>
+      <p class="section-sub">Alla produkter levereras med din logga eller design. Du väljer placering, storlek och antal — vi sköter resten.</p>
     </div>
-    <div class="products-grid" id="products-grid"></div>
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" onclick="filterProducts('alla',this)">Alla</button>
+      <button class="filter-btn" onclick="filterProducts('jacka',this)">Jackor & västar</button>
+      <button class="filter-btn" onclick="filterProducts('topp',this)">Toppar</button>
+      <button class="filter-btn" onclick="filterProducts('accessoar',this)">Accessoarer</button>
+      <button class="filter-btn" onclick="filterProducts('ovrigt',this)">Övrigt</button>
+    </div>
+    <div class="product-grid" id="product-grid"></div>
   </div>
 </section>
 
-<!-- DEKALER -->
-<section id="dekaler">
+<section id="placeringar">
   <div class="container">
-    <p class="section-eyebrow">Dekaler</p>
-    <h2 class="section-title">Dekaler & skyltar</h2>
-    <p class="section-sub">UV-beständig vinyl för fordon, fönster, väggar och mer. Max 2 färger. Precisionsskurna.</p>
-    <div class="dekal-grid" id="dekal-grid"></div>
-    <p style="font-size:.78rem;color:var(--mid);margin-top:1.25rem">* Priser per styck inkl. moms · Max 2 färger · Leverans 3–5 dagar · Fri frakt vid order över 500 kr</p>
+    <div class="reveal">
+      <div class="section-eyebrow">Tryckplaceringar</div>
+      <h2 class="section-title">Var vill du ha trycket?</h2>
+      <p class="section-sub">Välj en eller flera placeringar per plagg. Vi rekommenderar alltid en kombination som passar din design bäst.</p>
+    </div>
+    <div class="placement-grid reveal">
+      <div class="placement-card">
+        <span class="placement-icon">👕</span>
+        <div class="placement-name">Bröst</div>
+        <div class="placement-desc">Klassisk placering, vänster bröstficka eller centrerat. Passar loggor och enklare motiv.</div>
+        <span class="placement-size">Max ca 12×10 cm</span>
+      </div>
+      <div class="placement-card">
+        <span class="placement-icon">🔙</span>
+        <div class="placement-name">Rygg</div>
+        <div class="placement-desc">Stort och tydligt. Perfekt för text, slogans eller fullbordade motiv. Standard 15–20 cm ner från kragen.</div>
+        <span class="placement-size">Max ca 30×25 cm</span>
+      </div>
+      <div class="placement-card">
+        <span class="placement-icon">💪</span>
+        <div class="placement-name">Ärm</div>
+        <div class="placement-desc">Litet detaljtryck på vänster eller höger ärm. Fungerar bra som komplement till brösttryck.</div>
+        <span class="placement-size">Max ca 8×5 cm</span>
+      </div>
+      <div class="placement-card">
+        <span class="placement-icon">🧢</span>
+        <div class="placement-name">Keps / Mössa</div>
+        <div class="placement-desc">Centrerat på kepspannan eller på mössans front. Kompakt motiv eller logga.</div>
+        <span class="placement-size">Max ca 7×5 cm</span>
+      </div>
+      <div class="placement-card">
+        <span class="placement-icon">🎽</span>
+        <div class="placement-name">Bröst + Rygg</div>
+        <div class="placement-desc">Dubbeltryck med ett motiv fram och ett bak. Populärt val för profilkläder och evenemang.</div>
+        <span class="placement-size">Kombinationspaket</span>
+      </div>
+      <div class="placement-card">
+        <span class="placement-icon">📍</span>
+        <div class="placement-name">Anpassad</div>
+        <div class="placement-desc">Speciell placering? Hör av dig – vi hittar en lösning. Alltid mockup innan vi trycker.</div>
+        <span class="placement-size">På förfrågan</span>
+      </div>
+    </div>
   </div>
 </section>
 
-
-<!-- INSPIRATION -->
-<section id="inspiration">
+<section id="priser">
   <div class="container">
-    <div class="section-header">
-      <p class="section-eyebrow">Inspiration</p>
-      <h2 class="section-title">Vad kan vi trycka?</h2>
-      <p class="section-sub">Här är några exempel — vi kan trycka nästan vad som helst på ditt plagg.</p>
+    <div class="reveal">
+      <div class="section-eyebrow">Prisöversikt</div>
+      <h2 class="section-title">Raka priser, stor mängdrabatt</h2>
+      <p class="section-sub">Ju fler du beställer, desto lägre pris per plagg. Tabellen nedan gäller t-shirt med en tryckplacering.</p>
     </div>
-    <div class="insp-grid">
-      <div class="insp-card">
-        <img src="images/tryggman_hoodie.png" alt="Ros tryck" loading="lazy" style="background:#fff">
-        <div class="insp-overlay"></div>
-        <div class="insp-label">Streetwear</div>
+    <div style="overflow-x:auto" class="reveal">
+      <table class="price-table">
+        <thead><tr><th>Antal</th><th>Pris / st</th><th>Totalt (inkl. tryck)</th></tr></thead>
+        <tbody>
+          <tr><td>1 st</td><td>229 kr</td><td>229 kr</td></tr>
+          <tr><td>5–9 st</td><td>199 kr</td><td>995–1 791 kr</td></tr>
+          <tr><td>10–19 st</td><td>169 kr</td><td>1 690–3 211 kr</td></tr>
+          <tr><td>20–29 st</td><td>149 kr</td><td>2 980–4 321 kr</td></tr>
+          <tr><td>30–49 st</td><td>139 kr</td><td>4 170–6 811 kr</td></tr>
+          <tr class="price-highlight"><td>50+ st</td><td>129 kr</td><td>Kontakta oss</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="margin-top:1.5rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem" class="reveal">
+      <div style="background:var(--white);border-radius:10px;padding:1.25rem;box-shadow:var(--shadow)">
+        <div style="font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--mid);margin-bottom:.35rem">Tryck på eget plagg</div>
+        <div style="font-family:var(--fh);font-size:1.3rem;font-weight:900">Bröst 99 kr</div>
+        <div style="font-size:.8rem;color:var(--mid)">Rygg 149 kr &nbsp;·&nbsp; Bröst+rygg 229 kr</div>
       </div>
-      <div class="insp-card">
-        <img src="images/tryggman_ungdom.png" alt="Good Vibes tryck" loading="lazy" style="background:#fff">
-        <div class="insp-overlay"></div>
-        <div class="insp-label">Text & motiv</div>
+      <div style="background:var(--white);border-radius:10px;padding:1.25rem;box-shadow:var(--shadow)">
+        <div style="font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--mid);margin-bottom:.35rem">Kepsar & mössor</div>
+        <div style="font-family:var(--fh);font-size:1.3rem;font-weight:900">229–299 kr</div>
+        <div style="font-size:.8rem;color:var(--mid)">Baseball, snapback, beanie</div>
       </div>
-      <div class="insp-card">
-        <img src="images/insp_streetwear.png" alt="Streetwear tryck" loading="lazy" style="background:#1A1814">
-        <div class="insp-overlay"></div>
-        <div class="insp-label">Logotyp på hoodie</div>
-      </div>
-      <div class="insp-card">
-        <img src="images/insp_goodvibes.png" alt="Tryggman ungdom" loading="lazy" style="background:#1A1814">
-        <div class="insp-overlay"></div>
-        <div class="insp-label">Eget varumärke</div>
+      <div style="background:var(--white);border-radius:10px;padding:1.25rem;box-shadow:var(--shadow)">
+        <div style="font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--mid);margin-bottom:.35rem">Jackor & västar</div>
+        <div style="font-family:var(--fh);font-size:1.3rem;font-weight:900">399–999 kr</div>
+        <div style="font-size:.8rem;color:var(--mid)">Fleece, softshell, varsel</div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- TRYGGMAN -->
-<section id="tryggman-section">
+<section id="hur">
   <div class="container">
-    <div class="tryggman-grid">
-      <div class="tryggman-text">
-        <p class="section-eyebrow">Eget varumärke</p>
-        <h2 class="section-title">Tryggman <em>kollektion</em></h2>
-        <p>Hoodies och t-shirts med ett budskap — för dig som vill bära något meningsfullt. "Där trygghet skapas." Finns i vuxen- och ungdomsstorlek.</p>
-        <a class="btn-accent" href="https://tryggman.se" target="_blank" style="display:inline-block;text-decoration:none">Se Tryggman →</a>
-      </div>
-      <div class="tryggman-imgs">
-        <div class="tryggman-img"><img src="images/insp_goodvibes.png" alt="Tryggman hoodie" loading="lazy" style="object-fit:contain;background:#111"></div>
-        <div class="tryggman-img"><img src="images/insp_streetwear.png" alt="Tryggman streetwear" loading="lazy" style="object-fit:cover;background:#1A1814"></div>
-      </div>
+    <div class="reveal">
+      <div class="section-eyebrow">Process</div>
+      <h2 class="section-title">Så enkelt fungerar det</h2>
+      <p class="section-sub">Från din idé till färdigt plagg — vi håller dig uppdaterad hela vägen.</p>
+    </div>
+    <div class="steps reveal">
+      <div class="step"><div class="step-num">1</div><h4>Skicka förfrågan</h4><p>Fyll i formuläret med ditt plagg, antal och design. Bifoga gärna din logga i hög upplösning.</p></div>
+      <div class="step"><div class="step-num">2</div><h4>Godkänn mockup</h4><p>Vi skapar en digital mockup som visar exakt hur trycket ser ut på ditt plagg — innan vi trycker ett enda exemplar.</p></div>
+      <div class="step"><div class="step-num">3</div><h4>Vi trycker</h4><p>När du gett tummen upp startar produktionen. Vi använder DTF-teknik för hållbara, skarpa tryck på alla tyger.</p></div>
+      <div class="step"><div class="step-num">4</div><h4>Leverans</h4><p>Dina plagg levereras direkt hem till dig eller till din verksamhet. Snabb och säker frakt i hela Sverige.</p></div>
     </div>
   </div>
 </section>
 
-<!-- FAQ -->
 <section id="faq">
   <div class="container">
-    <p class="section-eyebrow">FAQ</p>
-    <h2 class="section-title">Vanliga frågor</h2>
-    <div class="faq-grid">
-      <div class="faq-item"><div class="faq-q">Måste jag beställa ett visst antal?</div><div class="faq-a">Nej — du kan beställa ett enda plagg. Vi tar emot allt från 1 till 500+ utan minimikrav.</div></div>
-      <div class="faq-item"><div class="faq-q">Vilka trycktekniker erbjuder ni?</div><div class="faq-a">Textilvinyl för loggor och text, lasertransfer för komplexa motiv och mörka plagg. Kepsar broderas via partner.</div></div>
-      <div class="faq-item"><div class="faq-q">Vilka filformat tar ni emot?</div><div class="faq-a">PNG, SVG, PDF, AI och EPS. JPG fungerar men högupplöst är alltid bäst.</div></div>
-      <div class="faq-item"><div class="faq-q">Hur lång är leveranstiden?</div><div class="faq-a">5–8 arbetsdagar från godkänt korrektur. Express 2–3 dagar finns mot tillägg.</div></div>
-      <div class="faq-item"><div class="faq-q">Vad kostar frakt?</div><div class="faq-a">Frakt via PostNord från 69 kr. Fri frakt vid 10+ plagg.</div></div>
-      <div class="faq-item"><div class="faq-q">Vad händer om jag inte är nöjd?</div><div class="faq-a">Nöjd-kund-garanti. Om trycket avviker från godkänt korrektur trycks det om utan kostnad.</div></div>
-      <div class="faq-item"><div class="faq-q">Kan ni storleksanpassa loggan?</div><div class="faq-a">Ja. Skriv önskade mått i kommentarsfältet eller låt oss föreslå en storlek.</div></div>
-      <div class="faq-item"><div class="faq-q">Jag saknar logga — kan ni hjälpa?</div><div class="faq-a">Vi erbjuder enkel grafisk hjälp mot timavgift. Hör av dig på info@önsketryck.se.</div></div>
+    <div class="reveal">
+      <div class="section-eyebrow">Vanliga frågor</div>
+      <h2 class="section-title">FAQ</h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Kan jag verkligen beställa bara 1 plagg?</div><div class="faq-a">Ja! Det är precis vad vi är bra på. Du betalar per styck utan minimumorder. Perfekt för prova-på-beställningar eller unika gåvor.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Vilka filformat accepterar ni för loggor?</div><div class="faq-a">Bäst kvalitet får du med vektorfiler (AI, EPS, SVG, PDF) eller PNG/JPG i hög upplösning (minst 300 DPI). Är du osäker? Skicka det du har — vi meddelar om vi behöver en bättre version.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Hur lång tid tar leveransen?</div><div class="faq-a">Normalt 5–10 arbetsdagar från godkänd mockup. Expressleverans kan ordnas mot tillägg — fråga oss.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Kan jag skicka in mina egna plagg att trycka på?</div><div class="faq-a">Absolut! Vi tar emot dina egna plagg och trycker på dem. Brösttryck 99 kr, ryggtryck 149 kr, bröst+rygg 229 kr.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Vilka material fungerar för DTF-tryck?</div><div class="faq-a">DTF fungerar på nästan alla tyger — bomull, polyester, blandmaterial, fleece och mer. Både ljusa och mörka plagg. Trycket är mjukt, hållbart och tvätttåligt.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Vad händer om jag inte är nöjd?</div><div class="faq-a">Vi jobbar alltid med godkänd mockup, vilket minimerar risken för missförstånd. Om något ändå inte stämmer med det godkända trycket löser vi det — din nöjdhet är viktigast.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-eyebrow">Kontakt & beställning</div>
+      <h2 class="section-title">Redo att beställa?</h2>
+      <p class="section-sub">Fyll i formuläret så återkommer vi med en offert och mockup. Inga dolda avgifter.</p>
+    </div>
+    <div class="contact-wrap reveal">
+      <div class="contact-info">
+        <div class="contact-point"><div class="cp-icon">📧</div><div><div class="cp-label">E-post</div><div class="cp-val"><a href="mailto:info@onsketryck.se">info@onsketryck.se</a></div></div></div>
+        <div class="contact-point"><div class="cp-icon">📍</div><div><div class="cp-label">Plats</div><div class="cp-val">Vika, Falun – Dalarna</div></div></div>
+        <div class="contact-point"><div class="cp-icon">⏱️</div><div><div class="cp-label">Svarstid</div><div class="cp-val">Inom 24 timmar på vardagar</div></div></div>
+        <div class="contact-point"><div class="cp-icon">🎨</div><div><div class="cp-label">Mockup</div><div class="cp-val">Alltid gratis, alltid innan tryck</div></div></div>
+        <div style="margin-top:1rem;padding:1.25rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px">
+          <div style="font-size:.8rem;color:rgba(255,255,255,.5);margin-bottom:.5rem;font-weight:600;text-transform:uppercase;letter-spacing:.07em">Tips</div>
+          <div style="font-size:.88rem;color:rgba(255,255,255,.75);line-height:1.65">Bifoga din logga eller design i mejlet — så kan vi skapa en mockup direkt utan extra frågor.</div>
+        </div>
+      </div>
+      <div class="order-form">
+        <form id="order-form" action="https://formspree.io/f/xgoqnaob" method="POST">
+          <div class="form-row"><label>Namn *</label><input type="text" name="name" placeholder="Ditt namn eller företag" required></div>
+          <div class="form-row"><label>E-post *</label><input type="email" name="email" placeholder="din@epost.se" required></div>
+          <div class="form-row"><label>Produkt</label>
+            <select name="produkt">
+              <option value="">Välj produkt...</option>
+              <option>Softshell-jacka</option><option>Fleecejacka</option><option>Fleeceväst</option>
+              <option>Sweatshirt</option><option>T-shirt</option><option>Hoodie</option>
+              <option>Keps (baseball)</option><option>Snapback</option><option>Mössa</option>
+              <option>Förkläde</option><option>Varselväst</option>
+              <option>Tryck på eget plagg</option><option>Övrigt / Vet ej ännu</option>
+            </select>
+          </div>
+          <div class="form-row"><label>Antal</label><input type="number" name="antal" placeholder="T.ex. 10" min="1"></div>
+          <div class="form-row"><label>Meddelande</label><textarea name="message" placeholder="Beskriv din idé, tryckplacering, färger eller bifoga logga..."></textarea></div>
+          <input type="hidden" name="_subject" value="Ny beställning – Önsketryck">
+          <button type="submit" class="form-submit">Skicka förfrågan →</button>
+          <div id="form-status"></div>
+        </form>
+      </div>
     </div>
   </div>
 </section>
 
 <footer>
-  <div class="footer-logo"><em>ÖNSKE</em>TRYCK</div>
-  <p>Klädtryck från ett plagg · <a href="#">info@önsketryck.se</a> · 010-000 00 00</p>
-  <p style="margin-top:.4rem">© 2025 Önsketryck. Alla rättigheter förbehållna.</p>
-</footer>
-
-<!-- PRODUCT MODAL -->
-<div class="overlay" id="product-overlay" onclick="closeModal(event)">
-  <div class="modal" id="product-modal">
-    <div class="modal-imgs" id="modal-img-area">
-      <button class="modal-close" onclick="closeProductModal()">✕</button>
+  <div class="foot-inner">
+    <div class="foot-logo"><em>Önske</em>tryck</div>
+    <div class="foot-links">
+      <a href="#produkter">Produkter</a><a href="#placeringar">Placeringar</a>
+      <a href="#priser">Priser</a><a href="#hur">Hur det fungerar</a>
+      <a href="#kontakt">Kontakt</a><a href="mailto:info@onsketryck.se">info@onsketryck.se</a>
     </div>
-    <div class="modal-body">
-      <div class="modal-tag" id="modal-tag">Populär</div>
-      <div class="modal-name" id="modal-name">Produkt</div>
-      <div class="modal-desc" id="modal-desc"></div>
-      <div class="modal-price" id="modal-price"></div>
-
-      <span class="opt-label">Storlek</span>
-      <div class="size-group" id="modal-sizes"></div>
-
-      <span class="opt-label">Antal</span>
-      <div class="qty-row">
-        <button class="qty-btn" onclick="changeQty(-1)">−</button>
-        <span class="qty-display" id="modal-qty">1</span>
-        <button class="qty-btn" onclick="changeQty(1)">+</button>
-        <span style="font-size:.8rem;color:var(--mid)" id="modal-total-price"></span>
-      </div>
-
-      <div class="divider"></div>
-      <span class="opt-label">Din logga (valfritt nu, krävs innan tryck)</span>
-      <div class="upload-zone" onclick="document.getElementById('modal-logo-input').click()">
-        <input type="file" id="modal-logo-input" accept="image/*,.pdf,.ai,.eps,.svg" onchange="previewModalLogo(event)">
-        <div class="ut">Klicka eller dra hit din logga</div>
-        <div class="us">PNG · SVG · PDF · AI · EPS · Max 50 MB</div>
-        <img id="modal-logo-preview" alt="Logga">
-      </div>
-      <div id="modal-logo-name" style="font-size:.75rem;color:var(--green);margin-bottom:.5rem"></div>
-
-      <span class="opt-label">Önskemål om färg, placering & text</span>
-      <textarea class="modal-notes" id="modal-notes" placeholder="T.ex. 'Svart hoodie, vit logga på bröstet (8 cm), företagsnamn på ryggen'"></textarea>
-
-      <button class="modal-add-btn" onclick="addToCartFromModal()">Lägg i varukorg</button>
-      <p class="modal-note">Korrektur skickas innan tryck · Betalning efter godkänt korrektur</p>
-    </div>
+    <div class="foot-copy">© 2026 Önsketryck · Vika, Dalarna · Klädtryck från 1 plagg</div>
   </div>
-</div>
-
-<!-- IMAGE LIGHTBOX -->
-<div class="img-lightbox" id="img-lightbox" onclick="closeLightbox()">
-  <span class="img-lightbox-close">✕</span>
-  <img id="lightbox-img" src="" alt="">
-</div>
+</footer>
 
 <!-- CART DRAWER -->
 <div class="cart-overlay" id="cart-overlay" onclick="toggleCart()"></div>
 <div class="cart-drawer" id="cart-drawer">
-  <div class="cart-header">
-    <h3>Varukorg</h3>
-    <button class="cart-close" onclick="toggleCart()">✕</button>
-  </div>
-  <div class="cart-items" id="cart-items-list">
-    <div class="cart-empty-msg">Din varukorg är tom</div>
-  </div>
-  <div class="cart-footer">
-    <div class="cart-total-row">
-      <span class="cart-total-label">Totalt inkl. moms</span>
-      <span class="cart-total-price" id="cart-total">0 kr</span>
-    </div>
-    <button class="checkout-btn" id="checkout-btn" onclick="openCheckout()" disabled>Gå till kassan →</button>
+  <div class="cart-head"><h3>Din varukorg</h3><button class="cart-close" onclick="toggleCart()">×</button></div>
+  <div class="cart-items" id="cart-items"><div class="cart-empty">Varukorgen är tom.<br>Välj ett plagg för att börja.</div></div>
+  <div class="cart-foot">
+    <div class="cart-total"><span class="label">Totalt (exkl. frakt)</span><span class="amount" id="cart-total">0 kr</span></div>
+    <button class="btn-checkout" onclick="checkout()">Skicka beställning →</button>
+    <div class="cart-note">Du får alltid en mockup för godkännande innan trycket påbörjas. Inga kortbetalningar – vi fakturerar.</div>
   </div>
 </div>
 
-<!-- CHECKOUT MODAL -->
-<div class="checkout-overlay" id="checkout-overlay" onclick="closeCheckout(event)">
-  <div class="checkout-modal" onclick="event.stopPropagation()">
-    <button class="checkout-back" onclick="closeCheckout()">← Tillbaka till varukorgen</button>
-    <h3>Kassa</h3>
-    <p class="sub">Vi skickar ett korrektur inom 24h · Betalning efter godkänt korrektur</p>
-
-    <div class="order-summary-box" id="checkout-summary"></div>
-
-    <div class="form-row">
-      <div class="form-group"><label class="form-label">Namn *</label><input class="form-input" type="text" id="co-name" placeholder="Anna Johansson"></div>
-      <div class="form-group"><label class="form-label">Företag</label><input class="form-input" type="text" id="co-company" placeholder="Företaget AB"></div>
-    </div>
-    <div class="form-row">
-      <div class="form-group"><label class="form-label">E-post *</label><input class="form-input" type="email" id="co-email" placeholder="din@epost.se"></div>
-      <div class="form-group"><label class="form-label">Telefon</label><input class="form-input" type="tel" id="co-phone" placeholder="070-000 00 00"></div>
-    </div>
-    <div class="form-group"><label class="form-label">Övriga önskemål</label><textarea class="form-input" id="co-notes" style="min-height:70px;resize:vertical" placeholder="Plaggets färg, specialönskemål m.m."></textarea></div>
-
-    <button class="submit-order-btn" id="submit-order-btn" onclick="submitOrder()">Skicka beställning →</button>
-    <p class="checkout-note">Du binder dig inte förrän du godkänt korrekturen</p>
-
-    <div class="success-box" id="success-box">
-      <div class="si">🎉</div>
-      <h4>Beställning mottagen!</h4>
-      <p>Tack! Vi skickar ett korrektur till din e-post inom 24 timmar.</p>
-    </div>
+<!-- MODAL -->
+<div class="modal-overlay" id="modal-overlay" onclick="closeModal()"></div>
+<div class="modal" id="product-modal">
+  <div class="modal-inner">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <div class="modal-img"><img id="modal-img" src="" alt=""></div>
+    <div class="modal-name" id="modal-name"></div>
+    <div class="modal-price" id="modal-price"></div>
+    <div class="modal-desc" id="modal-desc"></div>
+    <div><h4 style="font-weight:700;font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--mid);margin-bottom:.6rem">Tryckplacering</h4>
+    <div class="placement-opts" id="modal-placements"></div></div>
+    <div><h4 style="font-weight:700;font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--mid);margin-bottom:.6rem">Storlek</h4>
+    <div class="size-opts" id="modal-sizes"></div></div>
+    <div><h4 style="font-weight:700;font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--mid);margin-bottom:.6rem">Antal</h4>
+    <div class="qty-row">
+      <div class="qty-ctrl"><button onclick="changeQty(-1)">−</button><span id="modal-qty">1</span><button onclick="changeQty(1)">+</button></div>
+      <span class="qty-bulk" id="qty-bulk-label"></span>
+    </div></div>
+    <button class="btn-add-modal" onclick="addToCartFromModal()">Lägg i varukorg</button>
   </div>
 </div>
 
 <script>
-/* ── DATA ── */
-const PRODUCTS=[
-  {id:1,name:'T-shirt Unisex',cat:'tshirt',tag:'Populär',desc:'Klassisk rundhals, 100% bomull, 20+ färger. Perfekt för loggor och text.',p1:229,p3:219,p5:199,p10:179,area:'30×35 cm',svg:'tshirt',c:'#E8E4DC',sizes:['XS','S','M','L','XL','XXL']},
-  {id:2,name:'T-shirt Dam',cat:'tshirt',tag:null,desc:'Figurnära passform, ring-spunnet bomull. Mjuk och hållbar.',p1:239,p3:229,p5:209,p10:189,area:'25×30 cm',svg:'tshirt',c:'#DDD8D0',sizes:['XS','S','M','L','XL']},
-  {id:3,name:'T-shirt Barn',cat:'tshirt',tag:null,desc:'OEKO-TEX certifierad, storlek 98–164. Mjuk och hållbar.',p1:179,p3:169,p5:155,p10:139,area:'20×25 cm',svg:'tshirt',c:'#C8E4D0',sizes:['98','110','122','134','146','164']},
-  {id:4,name:'Hoodie Unisex',cat:'hoodie',tag:'Bästsäljare',desc:'320 g/m², fleecefodrad, stor känguru-ficka. En klassiker.',p1:499,p3:479,p5:449,p10:399,area:'30×35 cm',svg:'hoodie',c:'#D4D0C8',sizes:['XS','S','M','L','XL','XXL']},
-  {id:5,name:'Zip-hoodie',cat:'hoodie',tag:null,desc:'Dragkedja hela vägen, bred tryckaryta på bröstet.',p1:549,p3:529,p5:499,p10:449,area:'28×32 cm',svg:'hoodie',c:'#C4C0B8',sizes:['XS','S','M','L','XL','XXL']},
-  {id:6,name:'Sweatshirt',cat:'hoodie',tag:null,desc:'280 g/m², borstad insida, rundhals utan ficka.',p1:429,p3:409,p5:379,p10:339,area:'30×35 cm',svg:'sweat',c:'#D8D4CC',sizes:['XS','S','M','L','XL','XXL']},
-  {id:7,name:'Softshell-jacka',cat:'jacket',tag:null,desc:'Vind- och vattenavvisande, 3-lager stretch. Perfekt för utomhusbruk.',p1:749,p3:719,p5:679,p10:629,area:'25×28 cm',svg:'jacket',c:'#B0C0BC',sizes:['XS','S','M','L','XL','XXL']},
-  {id:8,name:'Fleecejacka',cat:'jacket',tag:null,desc:'300 g anti-pilling fleece, bröstfickor med dragkedja.',p1:649,p3:619,p5:579,p10:529,area:'25×28 cm',svg:'jacket',c:'#C8D4D0',sizes:['XS','S','M','L','XL','XXL']},
-  {id:9,name:'Polo-tröja',cat:'tshirt',tag:null,desc:'Pikéväv, tvåknäppt krage, 220 g/m². Snygg och proffsig.',p1:349,p3:329,p5:299,p10:269,area:'10×10 cm',svg:'polo',c:'#BFD0C4',sizes:['XS','S','M','L','XL','XXL']},
-  {id:10,name:'Funktions-T-shirt',cat:'tshirt',tag:null,desc:'Fuktavledande polyester, snabbtorkande, UPF30+.',p1:279,p3:259,p5:239,p10:215,area:'30×35 cm',svg:'tshirt',c:'#D0D8E0',sizes:['XS','S','M','L','XL','XXL']},
-  {id:11,name:'Arbetsväst',cat:'jacket',tag:'Nyhet',desc:'Reflexdetaljer, EN ISO 13688, dubbla fickor.',p1:399,p3:379,p5:349,p10:319,area:'22×25 cm',svg:'vest',c:'#F0C840',sizes:['XS','S','M','L','XL','XXL']},
-  {id:12,name:'Keps',cat:'accessory',tag:'Brodyr',desc:'Strukturerad 6-panel, bomull twill. Brodyr via partner.',p1:299,p3:279,p5:259,p10:239,area:'8×6 cm',svg:'cap',c:'#2A2A24',sizes:['One size']},
-  {id:13,name:'Mössa',cat:'accessory',tag:null,desc:'Dubbelvikt ribbstickad akryl, one-size, 10+ färger.',p1:199,p3:189,p5:175,p10:159,area:'8×6 cm',svg:'beanie',c:'#3A3830',sizes:['One size']},
-  {id:14,name:'Tote bag',cat:'other',tag:null,desc:'5 oz naturlig canvas, 38×42 cm, dubbla handtag.',p1:149,p3:139,p5:125,p10:109,area:'30×35 cm',svg:'tote',c:'#D4C8A8',sizes:['One size']},
-  {id:15,name:'Förkläde',cat:'other',tag:null,desc:'Tvättäkta canvas, justerbar halsbygel, ficka.',p1:279,p3:259,p5:239,p10:215,area:'25×30 cm',svg:'apron',c:'#D4C8A8',sizes:['One size']},
+const PRODUCTS = [
+  {id:1,name:'Softshell-jacka',cat:'jacka',img:'images/softshell-jacka.webp',price:949,desc:'Vindtät och vattentålig softshell-jacka med fleecefoder och huva. Perfekt för arbete utomhus eller som representationsjacka. Stort utrymme för tryck på bröst och rygg.',placements:['Bröst','Rygg','Ärm'],sizes:['XS','S','M','L','XL','XXL','3XL'],bulk:{1:949,10:899,20:849}},
+  {id:2,name:'Puffer-väst',cat:'jacka',img:'images/puffer-vast.jpg',price:499,desc:'Varm och lätt vadderad väst utan ärmar. Passar inomhus och utomhus. Proffsig profilplagg för hela laget.',placements:['Bröst','Rygg'],sizes:['XS','S','M','L','XL','XXL','3XL'],bulk:{1:499,5:469,10:439}},
+  {id:3,name:'Fleeceväst',cat:'jacka',img:'images/fleece-vast.jpg',price:399,desc:'Klassisk fleeceväst utan ärmar. Perfekt som mellanlager eller profilplagg. Dragkedja och fickor.',placements:['Bröst','Rygg'],sizes:['XS','S','M','L','XL','XXL','3XL'],bulk:{1:399,5:369,10:339}},
+  {id:4,name:'Fleecejacka dam',cat:'jacka',img:'images/fleecejacka-dam.png',price:449,desc:'Stickad fleecejacka för dam med dragkedja och sidfickor. Varm och snygg profiljacka.',placements:['Bröst','Rygg','Ärm'],sizes:['XS','S','M','L','XL','XXL'],bulk:{1:449,10:399}},
+  {id:5,name:'Fleecejacka',cat:'jacka',img:'images/fleecejacka.jpg',price:399,desc:'Klassisk fleecejacka med dragkedja och sidfickor med dragkedja. Varm och bekväm, perfekt för profilkläder.',placements:['Bröst','Rygg','Ärm'],sizes:['XS','S','M','L','XL','XXL','3XL'],bulk:{1:399,5:369,10:339}},
+  {id:6,name:'Sweatshirt',cat:'topp',img:'images/sweatshirt.png',price:329,desc:'Sweatshirt utan huva — enkel och snygg. Bra val när hoodin känns för mycket. Rymdigt och bekvämt med plats för stora ryggtryck.',placements:['Bröst','Rygg','Ärm'],sizes:['XS','S','M','L','XL','XXL','3XL'],bulk:{1:329,5:299,10:269,20:249,30:229}},
+  {id:7,name:'Varselväst',cat:'jacka',img:'images/varselvaest.png',price:249,desc:'Hi-vis varselväst i gult med reflexpanel. Uppfyller säkerhetskraven för bygge, lager och trafik. Bröst och rygg är optimala placeringar.',placements:['Bröst','Rygg'],sizes:['S/M','L/XL','XXL/3XL'],bulk:{1:249,5:229,10:199}},
+  {id:8,name:'Keps – baseball',cat:'accessoar',img:'images/keps-baseball.png',price:249,desc:'Klassisk 6-panel baseball-keps med strukturerat pannband. Justerbar bak. Levereras alltid i kartong för att behålla formen.',placements:['Front','Sida'],sizes:['One size'],bulk:{1:249,5:229,10:199}},
+  {id:9,name:'Snapback',cat:'accessoar',img:'images/keps-snapback.png',price:269,desc:'Plattbrättad snapback med snap-justering bak. Modern streetwear-stil med en tydlig, flat front — perfekt för tryck.',placements:['Front','Sida'],sizes:['One size'],bulk:{1:269,5:249,10:219}},
+  {id:10,name:'Mössa',cat:'accessoar',img:'images/mossa.png',price:179,desc:'Varm stickad beanie-mössa med bredt uppvik. Enkel och snygg design. Passar alla och ger maximal yta för brösttryck på uppviket.',placements:['Front','Sida'],sizes:['One size'],bulk:{1:179,5:159,10:139}},
+  {id:11,name:'Förkläde – långt',cat:'ovrigt',img:'images/forklade-lang.png',price:199,desc:'Heltäckande förkläde med halsnyckel, midjeband och frontficka. Perfekt för restauranger, caféer och hantverkare.',placements:['Bröst','Mitt'],sizes:['One size'],bulk:{1:199,5:179,10:159}},
+  {id:12,name:'Förkläde – kort',cat:'ovrigt',img:'images/forklade-kort.png',price:169,desc:'Halvlangt bib-förkläde med halsnyckel och löstagbar frontficka med dragkedja. Modernt och funktionellt.',placements:['Bröst','Mitt'],sizes:['One size'],bulk:{1:169,5:149,10:129}},
 ];
 
-const DEKALER=[
-  {id:'d1',icon:'🚗',name:'Bildekal',desc:'UV-beständig vinyl, tål väder och vind, perfekt för fordon och maskiner',a5:99,a4:149,a3:199,stor:349,tag:'Populär'},
-  {id:'d2',icon:'🪟',name:'Fönsterdekal',desc:'Genomskinlig eller frostad vinyl, monteras insida eller utsida',a5:109,a4:159,a3:219,stor:379,tag:null},
-  {id:'d3',icon:'🏢',name:'Väggdekal',desc:'Inomhusvinyl för kontor, butik eller verkstad',a5:99,a4:149,a3:199,stor:349,tag:null},
-  {id:'d4',icon:'⛑️',name:'Hjälmdekal',desc:'Slitstark vinyl för alla ytor — bygg, MC eller skidhjälm',a5:99,a4:129,a3:null,stor:null,tag:null},
-  {id:'d5',icon:'🚚',name:'Fordonsdekal',desc:'Större dekal för bil, lastbil, skåpbil eller släp',a5:null,a4:199,a3:299,stor:499,tag:'Nyhet'},
-  {id:'d6',icon:'💻',name:'Laptopdekal',desc:'Precisionsskuren, lämnar inga märken vid borttagning',a5:79,a4:109,a3:null,stor:null,tag:null},
-];
+let cart = [];
+let currentProduct = null;
+let currentQty = 1;
+let selectedPlacement = '';
+let selectedSize = '';
 
-const PHOTOS={
-  tshirt:'images/tshirt.png',
-  hoodie:'images/hoodie.png',
-  sweat:'images/sweatshirt.png',
-  polo:'images/polo.png',
-  jacket:'images/jacket.jpg',
-};
-
-/* ── SVG FALLBACKS ── */
-const SVG={
-  tshirt:c=>`<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><path d="M38,22 L14,34 L21,55 L38,49 L38,100 L82,100 L82,49 L99,55 L106,34 L82,22 Q71,16 60,17 Q49,16 38,22Z" fill="${c}" stroke="#B0ACA4" stroke-width="1.2"/><rect x="46" y="55" width="28" height="20" rx="2" fill="#D4521A" opacity=".9"/><text x="60" y="69" text-anchor="middle" fill="white" font-size="6.5" font-family="sans-serif" font-weight="bold">LOGO</text></svg>`,
-  hoodie:c=>`<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><path d="M60,12 Q50,12 46,19 L32,22 L10,36 L18,58 L32,52 L32,104 L88,104 L88,52 L102,58 L110,36 L88,22 L74,19 Q70,12 60,12Z" fill="${c}" stroke="#A4A09C" stroke-width="1.2"/><path d="M46,19 Q50,27 60,28 Q70,27 74,19" fill="none" stroke="#989490" stroke-width="1.8"/><rect x="42" y="42" width="36" height="26" rx="3" fill="#D4521A" opacity=".9"/><text x="60" y="59" text-anchor="middle" fill="white" font-size="6.5" font-family="sans-serif" font-weight="bold">LOGO</text></svg>`,
-  sweat:c=>`<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><path d="M38,22 L14,34 L21,55 L38,49 L38,100 L82,100 L82,49 L99,55 L106,34 L82,22 Q71,16 60,17 Q49,16 38,22Z" fill="${c}" stroke="#B0ACA4" stroke-width="1.2"/><rect x="44" y="55" width="32" height="22" rx="3" fill="#D4521A" opacity=".9"/><text x="60" y="70" text-anchor="middle" fill="white" font-size="6.5" font-family="sans-serif" font-weight="bold">LOGO</text></svg>`,
-  jacket:c=>`<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><path d="M38,20 L14,34 L22,54 L38,48 L38,100 L82,100 L82,48 L98,54 L106,34 L82,20 L72,18 L60,23 L48,18Z" fill="${c}" stroke="#A4A09C" stroke-width="1.2"/><line x1="60" y1="23" x2="60" y2="100" stroke="#9C9894" stroke-width="1.5"/><rect x="62" y="36" width="16" height="13" rx="2" fill="#D4521A" opacity=".9"/><text x="70" y="46" text-anchor="middle" fill="white" font-size="5.5" font-family="sans-serif" font-weight="bold">LOGO</text></svg>`,
-  polo:c=>`<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><path d="M38,22 L16,36 L24,55 L38,49 L38,100 L82,100 L82,49 L96,55 L104,36 L82,22 L72,19 L66,28 L60,30 L54,28 L48,19Z" fill="${c}" stroke="#A0B0A4" stroke-width="1.2"/><path d="M54,19 L54,36 L60,39 L66,36 L66,19" fill="#B0C4B8" stroke="#90AC9C" stroke-width=".9"/><rect x="44" y="54" width="18" height="14" rx="2" fill="#D4521A" opacity=".9"/><text x="53" y="64" text-anchor="middle" fill="white" font-size="6" font-family="sans-serif" font-weight="bold">LOGO</text></svg>`,
-  vest:c=>`<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><path d="M42,18 L26,30 L30,52 L42,48 L42,100 L78,100 L78,48 L90,52 L94,30 L78,18 L68,16 L60,22 L52,16Z" fill="${c}" stroke="#D4B820" stroke-width="1.2"/><line x1="60" y1="22" x2="60" y2="100" stroke="#C4A810" stroke-width="1.5"/><rect x="46" y="48" width="28" height="18" rx="2" fill="#D4521A" opacity=".9"/><text x="60" y="60" text-anchor="middle" fill="white" font-size="6.5" font-family="sans-serif" font-weight="bold">LOGO</text></svg>`,
-  cap:c=>`<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><path d="M22,72 Q22,42 60,35 Q98,42 98,72Z" fill="${c}"/><rect x="18" y="70" width="84" height="12" rx="3" fill="${c==='#2A2A24'?'#3A3A34':'#B8B4AC'}"/><path d="M16,76 L60,84 L60,90 Q34,87 16,76Z" fill="#F0EDE6"/><rect x="46" y="50" width="28" height="14" rx="2" fill="#D4521A" opacity=".9"/><text x="60" y="61" text-anchor="middle" fill="white" font-size="6" font-family="sans-serif" font-weight="bold">LOGO</text></svg>`,
-  beanie:c=>`<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><ellipse cx="60" cy="60" rx="40" ry="28" fill="${c}"/><rect x="20" y="78" width="80" height="10" rx="2" fill="${c}" opacity=".85"/><rect x="20" y="86" width="80" height="9" rx="2" fill="${c}" opacity=".7"/><circle cx="60" cy="35" r="5" fill="${c}"/><rect x="43" y="55" width="34" height="18" rx="2" fill="#D4521A" opacity=".9"/><text x="60" y="68" text-anchor="middle" fill="white" font-size="6.5" font-family="sans-serif" font-weight="bold">LOGO</text></svg>`,
-  tote:c=>`<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><path d="M44,30 Q44,18 60,18 Q76,18 76,30" fill="none" stroke="#B0AA98" stroke-width="3" stroke-linecap="round"/><rect x="26" y="30" width="68" height="78" rx="4" fill="${c}" stroke="#B0AA98" stroke-width="1.2"/><rect x="38" y="54" width="44" height="30" rx="2" fill="#D4521A" opacity=".9"/><text x="60" y="73" text-anchor="middle" fill="white" font-size="8" font-family="sans-serif" font-weight="bold">LOGO</text></svg>`,
-  apron:c=>`<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><path d="M38,10 Q60,7 82,10 L82,18 Q60,15 38,18Z" fill="${c}" stroke="#B0AA98" stroke-width="1"/><rect x="32" y="18" width="56" height="96" rx="4" fill="${c}" stroke="#B0AA98" stroke-width="1.2"/><rect x="42" y="50" width="36" height="24" rx="2" fill="#D4521A" opacity=".9"/><text x="60" y="66" text-anchor="middle" fill="white" font-size="7" font-family="sans-serif" font-weight="bold">LOGO</text></svg>`,
-};
-
-function getImg(type,c,large=false){
-  if(PHOTOS[type]){
-    const s=large?'width:100%;height:100%;object-fit:cover;cursor:zoom-in':'';
-    return`<img src="${PHOTOS[type]}" alt="${type}" loading="lazy" style="${s}" onclick="${large?'openLightbox(this.src)':''}">`;
+function getPrice(product, qty){
+  let p = product.price;
+  for(const[min,price]of Object.entries(product.bulk||{}).sort((a,b)=>b[0]-a[0])){
+    if(qty>=parseInt(min)){p=price;break}
   }
-  return(SVG[type]||SVG.tshirt)(c);
+  return p;
 }
 
-/* ── RENDER PRODUCTS ── */
-function renderProducts(cat='all'){
-  const grid=document.getElementById('products-grid');
-  const filtered=cat==='all'?PRODUCTS:PRODUCTS.filter(p=>p.cat===cat);
-  grid.innerHTML=filtered.map(p=>{
-    const tc=p.tag==='Nyhet'?'prod-tag new-t':p.tag==='Brodyr'?'prod-tag brodyr':'prod-tag';
-    return`<div class="product-card" onclick="openProductModal(${p.id})">
+function getBulkLabel(product, qty){
+  const b = product.bulk||{};
+  if(qty>=50&&b[50]) return `🎉 Bästa priset! ${b[50]} kr/st`;
+  if(qty>=30&&b[30]) return `✓ ${b[30]} kr/st vid 30+ st`;
+  if(qty>=20&&b[20]) return `✓ ${b[20]} kr/st vid 20+ st`;
+  if(qty>=10&&b[10]) return `✓ ${b[10]} kr/st vid 10+ st`;
+  if(qty>=5&&b[5]) return `✓ ${b[5]} kr/st vid 5+ st`;
+  if(b[5]) return `💡 Rabatt från 5 st (${b[5]} kr/st)`;
+  return '';
+}
+
+function renderProducts(filter='alla'){
+  const grid=document.getElementById('product-grid');
+  grid.innerHTML='';
+  PRODUCTS.filter(p=>filter==='alla'||p.cat===filter).forEach(p=>{
+    const card=document.createElement('div');
+    card.className='product-card';
+    card.innerHTML=`
       <div class="product-img">
-        ${getImg(p.svg,p.c)}
-        ${p.tag?`<span class="${tc}">${p.tag}</span>`:''}
+        <img src="${p.img}" alt="${p.name}" loading="lazy">
+        ${p.id<=3?'<div class="product-badge">Populär</div>':''}
       </div>
       <div class="product-body">
         <div class="product-name">${p.name}</div>
-        <div class="product-desc">${p.desc}</div>
-        <div class="product-footer">
-          <div class="product-price">från ${p.p1} kr <small>/ st</small></div>
-          <button class="add-btn">Välj →</button>
+        <div class="product-desc">${p.desc.substring(0,80)}...</div>
+        <div class="product-placements">${p.placements.map(pl=>`<span class="placement-tag">${pl}</span>`).join('')}</div>
+        <div style="display:flex;align-items:baseline;gap:.4rem">
+          <div class="product-price">${p.price} kr</div>
+          <div class="product-price-from">/ st</div>
         </div>
-      </div>
-    </div>`;
-  }).join('');
+        <div class="product-footer">
+          <button class="btn-add" onclick="openModal(${p.id})">Välj & lägg till</button>
+        </div>
+      </div>`;
+    grid.appendChild(card);
+  });
 }
 
 function filterProducts(cat,btn){
@@ -645,244 +630,120 @@ function filterProducts(cat,btn){
   renderProducts(cat);
 }
 
-/* ── RENDER HERO ── */
-function renderHero(){
-  const items=[{pid:1},{pid:4},{pid:9},{pid:12}];
-  document.getElementById('hero-imgs').innerHTML=items.map(({pid})=>{
-    const p=PRODUCTS.find(x=>x.id===pid);
-    const imgHtml=PHOTOS[p.svg]
-      ?`<img src="${PHOTOS[p.svg]}" alt="${p.name}" loading="lazy">`
-      :`<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center">${(SVG[p.svg]||SVG.tshirt)(p.c)}</div>`;
-    return`<div class="hero-img-card" onclick="openProductModal(${p.id})">
-      ${imgHtml}
-      <div class="hero-img-overlay"></div>
-      <div class="hero-img-info">
-        <span class="hin">${p.name}</span>
-        <span class="hip">från ${p.p1} kr</span>
-      </div>
-    </div>`;
-  }).join('');
-}
-
-/* ── RENDER DEKALER ── */
-function renderDekaler(){
-  document.getElementById('dekal-grid').innerHTML=DEKALER.map(d=>{
-    const sizes=[{l:'A5',p:d.a5},{l:'A4',p:d.a4},{l:'A3',p:d.a3},{l:'Stor',p:d.stor}];
-    return`<div class="dekal-card">
-      <div class="dekal-icon">${d.icon}</div>
-      <div class="dekal-name">${d.name}</div>
-      <div class="dekal-desc">${d.desc}</div>
-      <div class="dekal-sizes">${sizes.map(s=>`<div class="dekal-size${!s.p?' na':''}"><span class="ds">${s.l}</span><span class="dp">${s.p?s.p+' kr':'—'}</span></div>`).join('')}</div>
-      <div class="dekal-note">Max 2 färger · Fri frakt över 500 kr</div>
-    </div>`;
-  }).join('');
-}
-
-/* ── PRODUCT MODAL ── */
-let currentProduct=null, currentQty=1, currentSize='', modalLogoFile=null;
-
-function getUnitPrice(p,qty){
-  if(qty>=10)return p.p10;
-  if(qty>=5)return p.p5;
-  if(qty>=3)return p.p3;
-  return p.p1;
-}
-
-function openProductModal(id){
-  const p=PRODUCTS.find(x=>x.id===id);
-  currentProduct=p; currentQty=1; currentSize=p.sizes[0]; modalLogoFile=null;
-  // Image
-  const imgArea=document.getElementById('modal-img-area');
-  const closeBtn=`<button class="modal-close" onclick="closeProductModal()">✕</button>`;
-  if(PHOTOS[p.svg]){
-    imgArea.innerHTML=closeBtn+`<img src="${PHOTOS[p.svg]}" alt="${p.name}" style="width:100%;height:100%;object-fit:cover;cursor:zoom-in" onclick="openLightbox(this.src)">`;
-  } else {
-    imgArea.innerHTML=closeBtn+`<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center">${(SVG[p.svg]||SVG.tshirt)(p.c)}</div>`;
-  }
-  // Info
-  const tagEl=document.getElementById('modal-tag');
-  tagEl.textContent=p.tag||'';
-  tagEl.style.display=p.tag?'inline-block':'none';
-  document.getElementById('modal-name').textContent=p.name;
-  document.getElementById('modal-desc').textContent=p.desc;
-  document.getElementById('modal-logo-preview').style.display='none';
-  document.getElementById('modal-logo-name').textContent='';
-  document.getElementById('modal-notes').value='';
-  document.getElementById('modal-logo-input').value='';
-  // Sizes
-  document.getElementById('modal-sizes').innerHTML=p.sizes.map(s=>`<span class="size-chip${s===currentSize?' active':''}" onclick="selectSize(this,'${s}')">${s}</span>`).join('');
-  // Price
-  updateModalPrice();
+function openModal(id){
+  currentProduct=PRODUCTS.find(p=>p.id===id);
+  currentQty=1;
+  selectedPlacement=currentProduct.placements[0];
+  selectedSize=currentProduct.sizes[0];
+  document.getElementById('modal-img').src=currentProduct.img;
+  document.getElementById('modal-img').alt=currentProduct.name;
+  document.getElementById('modal-name').textContent=currentProduct.name;
+  document.getElementById('modal-price').textContent=getPrice(currentProduct,1)+' kr / st';
+  document.getElementById('modal-desc').textContent=currentProduct.desc;
   document.getElementById('modal-qty').textContent=1;
-  document.getElementById('product-overlay').classList.add('open');
+  document.getElementById('qty-bulk-label').textContent=getBulkLabel(currentProduct,1);
+  document.getElementById('modal-placements').innerHTML=currentProduct.placements.map((pl,i)=>
+    `<div class="placement-opt${i===0?' selected':''}" onclick="selectPlacement(this,'${pl}')">${pl}</div>`).join('');
+  document.getElementById('modal-sizes').innerHTML=currentProduct.sizes.map((s,i)=>
+    `<div class="size-opt${i===0?' selected':''}" onclick="selectSize(this,'${s}')">${s}</div>`).join('');
+  document.getElementById('modal-overlay').classList.add('open');
+  document.getElementById('product-modal').classList.add('open');
   document.body.style.overflow='hidden';
 }
 
-function updateModalPrice(){
-  const p=currentProduct;
-  const unit=getUnitPrice(p,currentQty);
-  const total=unit*currentQty;
-  document.getElementById('modal-price').innerHTML=`från ${p.p1} kr <small>/ st inkl. moms</small>`;
-  document.getElementById('modal-total-price').textContent=currentQty>1?`= ${total.toLocaleString('sv-SE')} kr totalt`:'';
-}
-
-function selectSize(el,size){
-  document.querySelectorAll('.size-chip').forEach(c=>c.classList.remove('active'));
-  el.classList.add('active');
-  currentSize=size;
-}
-
-function changeQty(delta){
-  currentQty=Math.max(1,Math.min(999,currentQty+delta));
-  document.getElementById('modal-qty').textContent=currentQty;
-  updateModalPrice();
-}
-
-function previewModalLogo(e){
-  const f=e.target.files[0];if(!f)return;
-  modalLogoFile=f.name;
-  document.getElementById('modal-logo-name').textContent='📎 '+f.name;
-  if(f.type.startsWith('image/')){
-    const r=new FileReader();
-    r.onload=ev=>{const img=document.getElementById('modal-logo-preview');img.src=ev.target.result;img.style.display='block';};
-    r.readAsDataURL(f);
-  }
-}
-
-function closeProductModal(){
-  document.getElementById('product-overlay').classList.remove('open');
+function closeModal(){
+  document.getElementById('modal-overlay').classList.remove('open');
+  document.getElementById('product-modal').classList.remove('open');
   document.body.style.overflow='';
 }
 
-function closeModal(e){
-  if(e.target===document.getElementById('product-overlay')) closeProductModal();
+function selectPlacement(el,val){
+  document.querySelectorAll('.placement-opt').forEach(e=>e.classList.remove('selected'));
+  el.classList.add('selected');selectedPlacement=val;
 }
-
-/* ── LIGHTBOX ── */
-function openLightbox(src){
-  const lb=document.getElementById('img-lightbox');
-  document.getElementById('lightbox-img').src=src;
-  lb.classList.add('open');
-  event.stopPropagation();
+function selectSize(el,val){
+  document.querySelectorAll('.size-opt').forEach(e=>e.classList.remove('selected'));
+  el.classList.add('selected');selectedSize=val;
 }
-function closeLightbox(){
-  document.getElementById('img-lightbox').classList.remove('open');
+function changeQty(delta){
+  currentQty=Math.max(1,currentQty+delta);
+  document.getElementById('modal-qty').textContent=currentQty;
+  document.getElementById('modal-price').textContent=getPrice(currentProduct,currentQty)+' kr / st';
+  document.getElementById('qty-bulk-label').textContent=getBulkLabel(currentProduct,currentQty);
 }
-
-/* ── CART ── */
-let cart=[], cartId=0;
 
 function addToCartFromModal(){
-  const p=currentProduct;
-  if(!currentSize){alert('Välj en storlek.');return;}
-  const unit=getUnitPrice(p,currentQty);
-  cart.push({
-    cartId:++cartId,
-    pid:p.id,name:p.name,svg:p.svg,c:p.c,
-    size:currentSize,qty:currentQty,
-    unit,total:unit*currentQty,
-    logo:modalLogoFile||'',
-    notes:document.getElementById('modal-notes').value.trim(),
-  });
-  closeProductModal();
-  renderCart();
-  toggleCart();
+  if(!currentProduct)return;
+  const price=getPrice(currentProduct,currentQty);
+  const existing=cart.find(i=>i.id===currentProduct.id&&i.size===selectedSize&&i.placement===selectedPlacement);
+  if(existing){existing.qty+=currentQty}
+  else{cart.push({id:currentProduct.id,name:currentProduct.name,img:currentProduct.img,price,qty:currentQty,size:selectedSize,placement:selectedPlacement})}
+  updateCart();closeModal();
+  setTimeout(()=>toggleCart(),150);
 }
 
-function removeFromCart(id){
-  cart=cart.filter(i=>i.cartId!==id);
-  renderCart();
-}
-
-function renderCart(){
-  const list=document.getElementById('cart-items-list');
-  const count=cart.reduce((a,i)=>a+i.qty,0);
-  const total=cart.reduce((a,i)=>a+i.total,0);
-  document.getElementById('nav-cart-count').textContent=count;
+function updateCart(){
+  const count=cart.reduce((s,i)=>s+i.qty,0);
+  const total=cart.reduce((s,i)=>s+i.price*i.qty,0);
+  document.getElementById('cart-count').textContent=count;
   document.getElementById('cart-total').textContent=total.toLocaleString('sv-SE')+' kr';
-  document.getElementById('checkout-btn').disabled=cart.length===0;
-  if(cart.length===0){list.innerHTML='<div class="cart-empty-msg">Din varukorg är tom</div>';return;}
-  list.innerHTML=cart.map(item=>{
-    const imgHtml=PHOTOS[item.svg]
-      ?`<img src="${PHOTOS[item.svg]}" alt="${item.name}">`
-      :`<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center">${(SVG[item.svg]||SVG.tshirt)(item.c)}</div>`;
-    return`<div class="cart-item">
-      <div class="cart-item-img">${imgHtml}</div>
-      <div class="cart-item-info">
-        <div class="cart-item-name">${item.name}</div>
-        <div class="cart-item-details">${item.qty} st · ${item.size}${item.logo?' · 📎 Logga bifogad':''}</div>
+  const container=document.getElementById('cart-items');
+  if(cart.length===0){container.innerHTML='<div class="cart-empty">Varukorgen är tom.<br>Välj ett plagg för att börja.</div>';return}
+  container.innerHTML=cart.map((item,idx)=>`
+    <div class="cart-item">
+      <div class="ci-img"><img src="${item.img}" alt="${item.name}"></div>
+      <div>
+        <div class="ci-name">${item.name}</div>
+        <div class="ci-detail">${item.size} · ${item.placement}</div>
+        <div class="ci-qty">
+          <button class="qty-btn" onclick="cartQty(${idx},-1)">−</button>
+          <span>${item.qty}</span>
+          <button class="qty-btn" onclick="cartQty(${idx},1)">+</button>
+          <button class="ci-remove" onclick="removeItem(${idx})">🗑</button>
+        </div>
       </div>
-      <div style="display:flex;align-items:center">
-        <span class="cart-item-price">${item.total.toLocaleString('sv-SE')} kr</span>
-        <button class="cart-item-remove" onclick="removeFromCart(${item.cartId})">✕</button>
-      </div>
-    </div>`;
-  }).join('');
+      <div class="ci-price">${(item.price*item.qty).toLocaleString('sv-SE')} kr</div>
+    </div>`).join('');
 }
 
+function cartQty(idx,delta){cart[idx].qty=Math.max(1,cart[idx].qty+delta);updateCart()}
+function removeItem(idx){cart.splice(idx,1);updateCart()}
 function toggleCart(){
-  const drawer=document.getElementById('cart-drawer');
-  const overlay=document.getElementById('cart-overlay');
-  const open=drawer.classList.toggle('open');
-  overlay.classList.toggle('open',open);
+  const d=document.getElementById('cart-drawer'),o=document.getElementById('cart-overlay');
+  const open=d.classList.toggle('open');
+  o.classList.toggle('open',open);
   document.body.style.overflow=open?'hidden':'';
 }
-
-/* ── CHECKOUT ── */
-function openCheckout(){
-  const total=cart.reduce((a,i)=>a+i.total,0);
-  const summary=cart.map((i,idx)=>`<strong>${idx+1}. ${i.name}</strong> — ${i.qty} st, ${i.size}${i.notes?' — '+i.notes:''} — ${i.total.toLocaleString('sv-SE')} kr`).join('<br>');
-  document.getElementById('checkout-summary').innerHTML=summary+`<br><br><strong>Totalt: ${total.toLocaleString('sv-SE')} kr inkl. moms</strong>`;
-  document.getElementById('success-box').style.display='none';
-  document.getElementById('submit-order-btn').disabled=false;
-  document.getElementById('submit-order-btn').textContent='Skicka beställning →';
-  toggleCart();
-  document.getElementById('checkout-overlay').classList.add('open');
-  document.body.style.overflow='hidden';
+function checkout(){
+  if(!cart.length)return;
+  const summary=cart.map(i=>`${i.qty}x ${i.name} (${i.size}, ${i.placement})`).join('\n');
+  const total=cart.reduce((s,i)=>s+i.price*i.qty,0);
+  window.location.href=`mailto:info@onsketryck.se?subject=${encodeURIComponent('Beställning – Önsketryck')}&body=${encodeURIComponent(`Hej!\n\nJag vill beställa:\n\n${summary}\n\nTotalt: ${total} kr\n\nMvh`)}`;
+}
+function toggleFaq(el){el.parentElement.classList.toggle('open')}
+function toggleMenu(el){
+  el.classList.toggle('active');
+  document.querySelector('.nav-links').style.display=el.classList.contains('active')?'flex':'none';
 }
 
-function closeCheckout(e){
-  if(!e||e.target===document.getElementById('checkout-overlay')){
-    document.getElementById('checkout-overlay').classList.remove('open');
-    document.body.style.overflow='';
-  }
-}
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 
-async function submitOrder(){
-  const name=document.getElementById('co-name').value.trim();
-  const email=document.getElementById('co-email').value.trim();
-  if(!name||!email){alert('Fyll i namn och e-post.');return;}
-  const btn=document.getElementById('submit-order-btn');
-  btn.disabled=true; btn.textContent='Skickar...';
-  const total=cart.reduce((a,i)=>a+i.total,0);
-  const cartSummary=cart.map((i,idx)=>`${idx+1}. ${i.name} — ${i.qty} st, ${i.size}${i.logo?', logga: '+i.logo:''}${i.notes?', önskemål: '+i.notes:''} — ${i.total.toLocaleString('sv-SE')} kr`).join('\n');
+document.getElementById('order-form').addEventListener('submit',async function(e){
+  e.preventDefault();
+  const btn=this.querySelector('.form-submit'),status=document.getElementById('form-status');
+  btn.textContent='Skickar...';btn.disabled=true;
   try{
-    const res=await fetch('https://formspree.io/f/xgoqnaob',{
-      method:'POST',
-      headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({
-        namn:name,epost:email,
-        telefon:document.getElementById('co-phone').value.trim(),
-        foretag:document.getElementById('co-company').value.trim(),
-        bestallning:cartSummary,
-        totalpris:total.toLocaleString('sv-SE')+' kr',
-        onskemol:document.getElementById('co-notes').value.trim(),
-      })
-    });
-    if(res.ok){
-      cart=[]; renderCart();
-      document.getElementById('success-box').style.display='block';
-      btn.textContent='✓ Skickad!';
-    } else throw new Error();
-  } catch{
-    btn.disabled=false; btn.textContent='Skicka beställning →';
-    alert('Något gick fel. Försök igen eller mejla info@önsketryck.se');
-  }
-}
+    const res=await fetch(this.action,{method:'POST',body:new FormData(this),headers:{Accept:'application/json'}});
+    if(res.ok){status.textContent='✓ Tack! Vi återkommer inom 24 timmar.';status.style.color='#1E7A48';this.reset()}
+    else throw new Error();
+  }catch{status.textContent='⚠ Något gick fel. Maila oss direkt på info@onsketryck.se';status.style.color='#D4521A'}
+  btn.textContent='Skicka förfrågan →';btn.disabled=false;
+});
 
-renderHero();
 renderProducts();
-renderDekaler();
 </script>
 </body>
 </html>
